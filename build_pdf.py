@@ -15,7 +15,7 @@ from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
-from reportlab.platypus import (PageBreak, Paragraph, SimpleDocTemplate,
+from reportlab.platypus import (Image, PageBreak, Paragraph, SimpleDocTemplate,
                                 Spacer, Table, TableStyle)
 
 HERE = Path(__file__).parent
@@ -37,6 +37,8 @@ S = {
     "ru": ParagraphStyle("ru", fontName="Body", fontSize=12, leading=16,
                          textColor=colors.HexColor("#666666")),
     "body": ParagraphStyle("body", fontName="Body", fontSize=11.5, leading=17),
+    "ru_body": ParagraphStyle("ru_body", fontName="Body", fontSize=10, leading=14.5,
+                              textColor=colors.HexColor("#444444")),
     "small": ParagraphStyle("small", fontName="Body", fontSize=10, leading=14,
                             textColor=colors.HexColor("#777777")),
 }
@@ -53,9 +55,13 @@ def lesson_page(lesson):
         Paragraph(esc(lesson["title"]), S["h1"]),
         Paragraph(esc(lesson["title_ru"]), S["ru"]),
         Spacer(1, 5 * mm),
-        Paragraph(esc(lesson["text"]), S["body"]),
-        Paragraph("Key words", S["h2"]),
     ]
+    img = HERE / "images" / f"lesson-{lesson['id']:03d}.jpg"
+    if img.exists():
+        story += [Image(str(img), width=55 * mm, height=55 * mm), Spacer(1, 4 * mm)]
+    for p in lesson["text"].split("\n\n"):
+        story += [Paragraph(esc(p.strip()), S["body"]), Spacer(1, 2 * mm)]
+    story.append(Paragraph("Key words", S["h2"]))
     rows = [[Paragraph(f"<b>{esc(en)}</b>", S["body"]), Paragraph(esc(ru), S["body"])]
             for en, ru in lesson["words"]]
     table = Table(rows, colWidths=[60 * mm, 100 * mm])
@@ -75,8 +81,12 @@ def lesson_page(lesson):
         Paragraph("_" * 70, S["small"]),
         Spacer(1, 4 * mm),
         Paragraph("_" * 70, S["small"]),
-        PageBreak(),
     ]
+    if lesson.get("text_ru"):
+        story.append(Paragraph("Перевод", S["h2"]))
+        for p in lesson["text_ru"].split("\n\n"):
+            story += [Paragraph(esc(p.strip()), S["ru_body"]), Spacer(1, 1.5 * mm)]
+    story.append(PageBreak())
     return story
 
 

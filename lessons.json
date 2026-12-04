@@ -6,11 +6,26 @@
     "title_ru": "Предвзятость подтверждения",
     "text": "Confirmation bias is our tendency to notice and remember information that supports what we already believe. At the same time, we ignore facts that go against our opinion. For example, if you think a colleague is lazy, you will remember every time they were late, but forget the days they worked hard. This bias feels comfortable, because it protects our view of the world. To fight it, ask yourself: \"What evidence would prove me wrong?\" and then look for it on purpose.",
     "words": [
-      ["tendency", "склонность"],
-      ["evidence", "доказательство, факты"],
-      ["to support", "подтверждать, поддерживать"],
-      ["to ignore", "игнорировать"],
-      ["on purpose", "намеренно"]
+      [
+        "tendency",
+        "склонность"
+      ],
+      [
+        "evidence",
+        "доказательство, факты"
+      ],
+      [
+        "to support",
+        "подтверждать, поддерживать"
+      ],
+      [
+        "to ignore",
+        "игнорировать"
+      ],
+      [
+        "on purpose",
+        "намеренно"
+      ]
     ],
     "example": "She only reads news that agrees with her views — that's classic confirmation bias.",
     "question": "What question can help you fight confirmation bias?",
@@ -24,11 +39,26 @@
     "title_ru": "Эффект якоря",
     "text": "The anchoring effect happens when the first number or fact we see strongly influences our next decisions. Shops use it all the time: a jacket marked \"was $200, now $120\" looks cheap, even if $120 is a normal price. The first number, $200, becomes an anchor. The anchor works even when it is clearly random. Before you make a decision about money, try to find your own reference point first, instead of accepting the one you are given.",
     "words": [
-      ["anchor", "якорь"],
-      ["to influence", "влиять"],
-      ["decision", "решение"],
-      ["random", "случайный"],
-      ["reference point", "точка отсчёта"]
+      [
+        "anchor",
+        "якорь"
+      ],
+      [
+        "to influence",
+        "влиять"
+      ],
+      [
+        "decision",
+        "решение"
+      ],
+      [
+        "random",
+        "случайный"
+      ],
+      [
+        "reference point",
+        "точка отсчёта"
+      ]
     ],
     "example": "The seller started at a very high price to set an anchor for the negotiation.",
     "question": "Why does \"was $200, now $120\" make a price look cheap?",
@@ -42,11 +72,26 @@
     "title_ru": "Эвристика доступности",
     "text": "The availability heuristic is a mental shortcut: we judge how common something is by how easily examples come to mind. After watching news about a plane crash, many people feel that flying is dangerous, although statistically it is one of the safest ways to travel. Dramatic events are easy to remember, so they seem more frequent than they are. When you feel worried about a risk, check the real numbers before you trust your feelings.",
     "words": [
-      ["shortcut", "короткий путь, упрощение"],
-      ["to judge", "оценивать, судить"],
-      ["to come to mind", "приходить в голову"],
-      ["frequent", "частый"],
-      ["although", "хотя"]
+      [
+        "shortcut",
+        "короткий путь, упрощение"
+      ],
+      [
+        "to judge",
+        "оценивать, судить"
+      ],
+      [
+        "to come to mind",
+        "приходить в голову"
+      ],
+      [
+        "frequent",
+        "частый"
+      ],
+      [
+        "although",
+        "хотя"
+      ]
     ],
     "example": "Because of the availability heuristic, people often overestimate rare but dramatic risks.",
     "question": "Why do plane crashes seem more common than they really are?",
@@ -60,11 +105,26 @@
     "title_ru": "Негативная предвзятость",
     "text": "Negativity bias means that bad experiences affect us more strongly than good ones of the same size. One rude comment can ruin a day full of compliments. Scientists think this helped our ancestors survive: noticing danger was more important than noticing pleasant things. Today it can make us too pessimistic. A simple habit helps: every evening, write down three good things that happened during the day, even small ones.",
     "words": [
-      ["to affect", "влиять, затрагивать"],
-      ["rude", "грубый"],
-      ["to ruin", "испортить"],
-      ["ancestors", "предки"],
-      ["to survive", "выживать"]
+      [
+        "to affect",
+        "влиять, затрагивать"
+      ],
+      [
+        "rude",
+        "грубый"
+      ],
+      [
+        "to ruin",
+        "испортить"
+      ],
+      [
+        "ancestors",
+        "предки"
+      ],
+      [
+        "to survive",
+        "выживать"
+      ]
     ],
     "example": "Ten good reviews and one bad one — and he only talks about the bad one. That's negativity bias.",
     "question": "Why might negativity bias have helped our ancestors?",
@@ -78,11 +138,26 @@
     "title_ru": "Ошибка невозвратных затрат",
     "text": "The sunk cost fallacy is the habit of continuing something only because we have already invested time, money or effort in it. Imagine you paid for a boring film and stay until the end, although you would be happier leaving. The money is gone either way, so it should not affect your choice. A good question to ask is: \"If I were starting today, would I choose this?\" If the answer is no, it may be time to stop.",
     "words": [
-      ["sunk cost", "невозвратные затраты"],
-      ["fallacy", "ошибка (в рассуждении)"],
-      ["to invest", "вкладывать"],
-      ["effort", "усилие"],
-      ["either way", "в любом случае"]
+      [
+        "sunk cost",
+        "невозвратные затраты"
+      ],
+      [
+        "fallacy",
+        "ошибка (в рассуждении)"
+      ],
+      [
+        "to invest",
+        "вкладывать"
+      ],
+      [
+        "effort",
+        "усилие"
+      ],
+      [
+        "either way",
+        "в любом случае"
+      ]
     ],
     "example": "He kept repairing his old car because of the sunk cost fallacy — he had already spent so much on it.",
     "question": "Which question helps you avoid the sunk cost fallacy?",
@@ -94,35 +169,831 @@
     "topic": "Social psychology",
     "title": "Spotlight effect",
     "title_ru": "Эффект прожектора",
-    "text": "The spotlight effect is the feeling that other people notice our mistakes and appearance much more than they really do. In one famous study, students wore an embarrassing T-shirt into a room. They expected about half of the people to notice it, but far fewer actually did. Most people are busy thinking about themselves. Remembering this can make you more relaxed when you speak English and make small mistakes.",
+    "hook": "Everyone is looking at you? Science says: far fewer people than you think.",
+    "hook_ru": "Кажется, что все смотрят на тебя? Наука говорит: гораздо меньше людей, чем ты думаешь.",
+    "text": "The spotlight effect is our tendency to believe that other people notice us much more than they really do. We feel as if we are standing under a bright stage light: every mistake, every bad hair day, every wrong word seems visible to everyone.\n\nIn a famous study from 2000, psychologist Thomas Gilovich asked students to walk into a room wearing a T-shirt with a big photo of a singer they found embarrassing. Afterwards, the students guessed that about half of the people in the room had noticed the shirt. In reality, only about a quarter had noticed it.\n\nWhy does this happen? We live inside our own heads. We know every detail of our appearance and our feelings, so it is hard to imagine that others are simply busy with their own thoughts. Psychologists call this being anchored to our own perspective.\n\nThis effect matters for language learners. Many people stay silent because they are afraid of making mistakes in English. But the listener is usually focused on the meaning, not on your grammar. Remembering the spotlight effect can help you relax, speak more often and learn faster.",
+    "text_ru": "Эффект прожектора — это наша склонность думать, что другие люди замечают нас гораздо больше, чем на самом деле. Нам кажется, будто мы стоим под ярким светом сцены: каждая ошибка, каждая неудачная причёска, каждое неверное слово видны всем.\n\nВ знаменитом исследовании 2000 года психолог Томас Гилович попросил студентов войти в комнату в футболке с большим фото певца, которое им казалось постыдным. Потом студенты предполагали, что футболку заметила примерно половина людей в комнате. На самом деле её заметила лишь примерно четверть.\n\nПочему так происходит? Мы живём внутри собственной головы. Мы знаем каждую деталь своей внешности и своих чувств, поэтому нам трудно представить, что другие просто заняты своими мыслями. Психологи называют это «привязкой» к собственной точке зрения.\n\nЭтот эффект важен для тех, кто учит язык. Многие молчат, потому что боятся ошибиться в английском. Но собеседник обычно сосредоточен на смысле, а не на вашей грамматике. Помня об эффекте прожектора, легче расслабиться, чаще говорить и быстрее учиться.",
     "words": [
-      ["spotlight", "прожектор, луч света"],
-      ["appearance", "внешность"],
-      ["embarrassing", "неловкий, постыдный"],
-      ["to expect", "ожидать"],
-      ["relaxed", "расслабленный, спокойный"]
+      [
+        "spotlight",
+        "прожектор"
+      ],
+      [
+        "to notice",
+        "замечать"
+      ],
+      [
+        "embarrassing",
+        "постыдный, неловкий"
+      ],
+      [
+        "appearance",
+        "внешность"
+      ],
+      [
+        "to guess",
+        "предполагать, угадывать"
+      ],
+      [
+        "perspective",
+        "точка зрения"
+      ],
+      [
+        "to be focused on",
+        "быть сосредоточенным на"
+      ],
+      [
+        "to relax",
+        "расслабиться"
+      ]
     ],
-    "example": "Don't worry about your accent — it's just the spotlight effect, nobody is judging you.",
-    "question": "How can the spotlight effect help you speak English with more confidence?",
-    "answer": "Other people notice our mistakes much less than we think, so we can relax and speak.",
-    "teaser": "Afraid to make mistakes in English? People notice them less than you think. Today: the spotlight effect, in PRO."
+    "example": "I spilled coffee on my shirt and felt that everyone was staring — classic spotlight effect.",
+    "example_ru": "Я пролил кофе на рубашку, и мне казалось, что все пялятся, — классический эффект прожектора.",
+    "question": "In Gilovich's study, how many people really noticed the embarrassing T-shirt?",
+    "question_ru": "Сколько людей на самом деле заметили неловкую футболку в исследовании Гиловича?",
+    "answer": "About a quarter — half as many as the students expected.",
+    "answer_ru": "Примерно четверть — вдвое меньше, чем ожидали студенты.",
+    "teaser": "Боишься ошибиться в английском, потому что «все заметят»? Учёные проверили: замечают вдвое меньше людей, чем нам кажется. Сегодня в PRO — эффект прожектора (spotlight effect), полный урок и перевод.",
+    "image_prompt": "a small person standing alone under a huge theatrical spotlight while the audience in the dark is looking at their phones"
   },
   {
     "id": 7,
     "topic": "Habits",
     "title": "The habit loop",
     "title_ru": "Петля привычки",
-    "text": "Many researchers describe a habit as a loop with three parts: a cue, a routine and a reward. The cue is a trigger, like your phone vibrating. The routine is the action, like checking messages. The reward is the pleasant feeling you get. To build a new habit, connect it to a clear cue, keep the routine small, and give yourself a reward. For example: after morning coffee (cue), learn five English words (routine), then mark the day in a calendar (reward).",
+    "hook": "Habits are not about willpower. They are about design.",
+    "hook_ru": "Привычки — это не про силу воли. Это про устройство среды.",
+    "text": "Researchers often describe a habit as a loop with three parts: a cue, a routine and a reward. The cue is a trigger, for example your phone vibrating. The routine is the action, such as checking your messages. The reward is the small pleasant feeling you get afterwards. When the loop repeats many times, the brain starts to run it automatically, almost without thinking.\n\nHow long does it take to build a habit? A popular myth says 21 days. A 2010 study by Phillippa Lally at University College London followed people who tried to form new habits. On average, it took 66 days for an action to become automatic, and the range was huge: from 18 to 254 days. Missing one day did not ruin the process.\n\nThe practical lesson is simple. Do not rely on motivation, because motivation goes up and down. Instead, connect the new action to a clear cue that already exists in your day. Keep the routine very small at the start, so it is easy to repeat. Then give yourself a quick reward.\n\nFor example: after morning coffee (cue), read one short English text (routine), then put a mark in your calendar (reward). Small and boring wins over big and heroic.",
+    "text_ru": "Исследователи часто описывают привычку как петлю из трёх частей: сигнал, действие и награда. Сигнал — это пусковой момент, например вибрация телефона. Действие — то, что вы делаете, например проверяете сообщения. Награда — небольшое приятное чувство после этого. Когда петля повторяется много раз, мозг начинает запускать её автоматически, почти не думая.\n\nСколько времени нужно, чтобы сформировать привычку? Популярный миф говорит — 21 день. Исследование Филиппы Лалли из Университетского колледжа Лондона (2010) наблюдало за людьми, которые пытались выработать новые привычки. В среднем действию требовалось 66 дней, чтобы стать автоматическим, а разброс был огромным: от 18 до 254 дней. Пропуск одного дня процесс не разрушал.\n\nПрактический вывод простой. Не полагайтесь на мотивацию: она то растёт, то падает. Вместо этого привяжите новое действие к понятному сигналу, который уже есть в вашем дне. В начале делайте действие совсем маленьким, чтобы его было легко повторять. И сразу давайте себе небольшую награду.\n\nНапример: после утреннего кофе (сигнал) прочитать один короткий текст на английском (действие), затем поставить отметку в календаре (награда). Маленькое и скучное побеждает большое и героическое.",
     "words": [
-      ["cue", "сигнал, подсказка"],
-      ["routine", "привычное действие"],
-      ["reward", "награда"],
-      ["trigger", "триггер, пусковой сигнал"],
-      ["to build a habit", "выработать привычку"]
+      [
+        "cue",
+        "сигнал, подсказка"
+      ],
+      [
+        "routine",
+        "привычное действие"
+      ],
+      [
+        "reward",
+        "награда"
+      ],
+      [
+        "trigger",
+        "пусковой сигнал"
+      ],
+      [
+        "automatic",
+        "автоматический"
+      ],
+      [
+        "on average",
+        "в среднем"
+      ],
+      [
+        "to rely on",
+        "полагаться на"
+      ],
+      [
+        "to build a habit",
+        "выработать привычку"
+      ]
     ],
     "example": "Putting my running shoes by the door is the cue for my morning run.",
-    "question": "Name the three parts of the habit loop.",
-    "answer": "Cue, routine and reward.",
-    "teaser": "How do habits really work? Cue → routine → reward. Build your English habit with today's PRO lesson."
+    "example_ru": "Кроссовки у двери — это сигнал для моей утренней пробежки.",
+    "question": "According to Lally's study, how long does it take on average for a habit to become automatic?",
+    "question_ru": "Сколько в среднем нужно времени, чтобы привычка стала автоматической, по данным Лалли?",
+    "answer": "About 66 days, with a range from 18 to 254 days.",
+    "answer_ru": "Около 66 дней, с разбросом от 18 до 254 дней.",
+    "teaser": "«Привычка формируется за 21 день» — миф. Реальная цифра из исследования в 3 раза больше, и это хорошая новость. Петля привычки (habit loop) — сегодня в PRO.",
+    "image_prompt": "a circular loop of three connected stepping stones on calm water, a coffee cup, an open book and a small check mark symbol as shapes"
+  },
+  {
+    "id": 8,
+    "topic": "What psychology studies",
+    "title": "What psychology really studies",
+    "title_ru": "Что на самом деле изучает психология",
+    "hook": "No, psychologists cannot read your mind. Here is what they actually do.",
+    "hook_ru": "Нет, психологи не читают мысли. Вот чем они занимаются на самом деле.",
+    "text": "Psychology is the scientific study of behaviour and mental processes. Behaviour is what we can observe: what people say, do and choose. Mental processes are what happens inside: perception, memory, emotions, thinking and motivation.\n\nThe key word is scientific. A psychologist does not simply share opinions about people. They ask a question, form a hypothesis, collect data and check whether the data support the idea. If the evidence says no, a good psychologist changes their mind.\n\nThis is the difference between psychology and everyday wisdom. Popular sayings often contradict each other: \"Birds of a feather flock together\" but \"Opposites attract\". Research helps us find out which one is true and when. For couples, for example, studies mostly find that similarity in values predicts a stable relationship better than opposite personalities.\n\nPsychology also has many branches. Clinical psychology helps people with mental disorders. Cognitive psychology studies memory and attention. Social psychology looks at how other people influence us. Developmental psychology follows how we change from childhood to old age. Neuropsychology connects the mind with the brain.\n\nSo the next time someone says \"You are a psychologist, so tell me what I am thinking\", you can smile and answer: \"I study how people think — not what you think right now.\"",
+    "text_ru": "Психология — это научное изучение поведения и психических процессов. Поведение — то, что можно наблюдать: что люди говорят, делают и выбирают. Психические процессы — то, что происходит внутри: восприятие, память, эмоции, мышление и мотивация.\n\nКлючевое слово — «научное». Психолог не просто делится мнением о людях. Он задаёт вопрос, формулирует гипотезу, собирает данные и проверяет, подтверждают ли данные идею. Если факты говорят «нет», хороший психолог меняет своё мнение.\n\nВ этом разница между психологией и житейской мудростью. Народные поговорки часто противоречат друг другу: «Рыбак рыбака видит издалека», но «Противоположности притягиваются». Исследования помогают выяснить, что из этого правда и когда. Например, для пар исследования в основном показывают, что сходство ценностей лучше предсказывает стабильные отношения, чем противоположные характеры.\n\nУ психологии много направлений. Клиническая психология помогает людям с психическими расстройствами. Когнитивная изучает память и внимание. Социальная — как другие люди влияют на нас. Психология развития прослеживает, как мы меняемся от детства до старости. Нейропсихология связывает психику с мозгом.\n\nТак что в следующий раз, когда вам скажут: «Ты же психолог, скажи, о чём я думаю», можно улыбнуться и ответить: «Я изучаю, как люди думают, а не о чём ты думаешь прямо сейчас».",
+    "words": [
+      [
+        "behaviour",
+        "поведение"
+      ],
+      [
+        "mental processes",
+        "психические процессы"
+      ],
+      [
+        "hypothesis",
+        "гипотеза"
+      ],
+      [
+        "evidence",
+        "доказательства, факты"
+      ],
+      [
+        "to contradict",
+        "противоречить"
+      ],
+      [
+        "to predict",
+        "предсказывать"
+      ],
+      [
+        "branch",
+        "направление, отрасль"
+      ],
+      [
+        "mental disorder",
+        "психическое расстройство"
+      ]
+    ],
+    "example": "Her hypothesis was that sleep improves memory, so she collected data from 200 students.",
+    "example_ru": "Её гипотеза была в том, что сон улучшает память, поэтому она собрала данные 200 студентов.",
+    "question": "What are the two main things psychology studies?",
+    "question_ru": "Какие две главные вещи изучает психология?",
+    "answer": "Behaviour (what we can observe) and mental processes (what happens inside the mind).",
+    "answer_ru": "Поведение (то, что можно наблюдать) и психические процессы (то, что происходит внутри).",
+    "teaser": "«Ты психолог — скажи, о чём я думаю». Знакомо? Разбираем, чем психология отличается от житейской мудрости и почему поговорки противоречат друг другу. Сегодня в PRO.",
+    "image_prompt": "a human head silhouette in profile made of gentle layered shapes with a small magnifying glass and tiny scientific charts floating around it"
+  },
+  {
+    "id": 9,
+    "topic": "Research methods",
+    "title": "Observer bias: we see what we expect",
+    "title_ru": "Ошибка наблюдателя: мы видим то, что ожидаем",
+    "hook": "A horse that could count, and rats that became smarter because of a label.",
+    "hook_ru": "Лошадь, которая «умела считать», и крысы, поумневшие из‑за ярлыка.",
+    "text": "Observation looks like the simplest research method: just watch and write down what you see. But psychologists learned that the observer is not a neutral camera. Our expectations quietly change what we notice and how we interpret it. This is called observer bias.\n\nA classic story is Clever Hans, a horse in Germany in the early 1900s. Hans seemed to solve maths problems by tapping his hoof. In 1907 psychologist Oskar Pfungst discovered the truth: Hans was reading tiny, unconscious signals from the people around him. When the questioner did not know the answer, Hans failed.\n\nIn 1963 Robert Rosenthal gave students ordinary rats. Half of the students were told their rats were \"maze-bright\", the others that their rats were \"maze-dull\". The \"bright\" rats learned the maze faster. The rats were the same; the students' expectations changed how they handled and recorded them.\n\nHow do scientists protect themselves? They use clear definitions of what to count, two or more independent observers, and \"blind\" procedures, where the observer does not know which group is which.\n\nYou can use this idea in daily life. If you already think a colleague is lazy, you will easily \"see\" laziness. Before judging, ask: what would I notice if I expected the opposite?",
+    "text_ru": "Наблюдение кажется самым простым методом исследования: просто смотри и записывай, что видишь. Но психологи выяснили, что наблюдатель — не нейтральная камера. Наши ожидания незаметно меняют то, что мы замечаем, и то, как мы это объясняем. Это называется ошибкой наблюдателя.\n\nКлассическая история — Умный Ганс, конь из Германии начала 1900‑х. Казалось, что Ганс решает математические задачи, постукивая копытом. В 1907 году психолог Оскар Пфунгст раскрыл правду: Ганс считывал крошечные неосознанные сигналы людей вокруг. Когда спрашивающий сам не знал ответа, Ганс ошибался.\n\nВ 1963 году Роберт Розенталь дал студентам обычных крыс. Половине сказали, что их крысы «способные к лабиринту», другим — что «неспособные». «Способные» крысы быстрее проходили лабиринт. Крысы были одинаковыми; ожидания студентов изменили то, как они обращались с животными и записывали результаты.\n\nКак учёные защищаются от этого? Они используют чёткие определения того, что считать, двух и более независимых наблюдателей и «слепые» процедуры, когда наблюдатель не знает, какая группа какая.\n\nЭту идею можно применять и в жизни. Если вы уже считаете коллегу ленивым, вы легко «увидите» лень. Прежде чем судить, спросите себя: что бы я заметил, если бы ожидал противоположного?",
+    "words": [
+      [
+        "observation",
+        "наблюдение"
+      ],
+      [
+        "observer bias",
+        "ошибка (предвзятость) наблюдателя"
+      ],
+      [
+        "expectation",
+        "ожидание"
+      ],
+      [
+        "to interpret",
+        "истолковывать"
+      ],
+      [
+        "unconscious",
+        "неосознанный"
+      ],
+      [
+        "maze",
+        "лабиринт"
+      ],
+      [
+        "independent",
+        "независимый"
+      ],
+      [
+        "blind procedure",
+        "слепая процедура"
+      ]
+    ],
+    "example": "To avoid observer bias, the researchers did not tell the coders which children were in the training group.",
+    "example_ru": "Чтобы избежать ошибки наблюдателя, исследователи не сказали кодировщикам, какие дети были в тренировочной группе.",
+    "question": "Why did Clever Hans fail when the questioner did not know the answer?",
+    "question_ru": "Почему Умный Ганс ошибался, когда спрашивающий не знал ответа?",
+    "answer": "Because Hans was reading unconscious body signals from the questioner, not doing maths.",
+    "answer_ru": "Потому что Ганс считывал неосознанные сигналы тела спрашивающего, а не считал.",
+    "teaser": "Лошадь, которая «решала задачи», и крысы, поумневшие из‑за ярлыка. Почему мы видим то, что ожидаем, — ошибка наблюдателя (observer bias). Сегодня в PRO.",
+    "image_prompt": "a calm horse standing next to a chalkboard with simple shapes, a person in old-fashioned clothes watching closely, vintage soft colors"
+  },
+  {
+    "id": 10,
+    "topic": "Research methods",
+    "title": "Correlation is not causation",
+    "title_ru": "Корреляция — не причинность",
+    "hook": "Ice cream sales and drownings rise together. Should we ban ice cream?",
+    "hook_ru": "Продажи мороженого и случаи утопления растут вместе. Запретить мороженое?",
+    "text": "A correlation means that two things change together. When one goes up, the other goes up too (a positive correlation), or the other goes down (a negative correlation). Correlations are useful, but they do not tell us what causes what.\n\nA famous example: in summer, ice cream sales and drownings both increase. Ice cream does not make people drown. A third variable, hot weather, causes both: people buy more ice cream and swim more often. Psychologists call this the third-variable problem.\n\nThere is also the problem of direction. People who exercise are often happier. Does exercise make them happy, or do happy people have more energy to exercise? A correlation alone cannot answer.\n\nTo find causes, psychologists use experiments. They randomly divide people into groups, change only one thing (the independent variable) and measure the result (the dependent variable). Random assignment makes the groups similar in everything else, so the difference can be explained by the change itself.\n\nRemember this when you read headlines like \"Coffee drinkers live longer\" or \"Children who play video games have lower grades\". Ask three questions: Was it an experiment or just a correlation? Could a third variable explain it? Could the cause go in the other direction?",
+    "text_ru": "Корреляция означает, что две вещи меняются вместе. Когда одна растёт, другая тоже растёт (положительная корреляция) или, наоборот, снижается (отрицательная корреляция). Корреляции полезны, но они не говорят, что является причиной чего.\n\nИзвестный пример: летом растут и продажи мороженого, и количество утоплений. Мороженое не заставляет людей тонуть. Обе вещи вызывает третья переменная — жаркая погода: люди покупают больше мороженого и чаще купаются. Психологи называют это проблемой третьей переменной.\n\nЕсть ещё проблема направления. Люди, которые занимаются спортом, часто счастливее. Спорт делает их счастливыми — или у счастливых людей просто больше энергии на спорт? Одна корреляция не может ответить.\n\nЧтобы найти причины, психологи проводят эксперименты. Они случайным образом делят людей на группы, меняют только одно (независимую переменную) и измеряют результат (зависимую переменную). Случайное распределение делает группы похожими во всём остальном, поэтому разницу можно объяснить именно этим изменением.\n\nПомните об этом, когда читаете заголовки вроде «Любители кофе живут дольше» или «У детей, играющих в видеоигры, оценки ниже». Задайте три вопроса: это был эксперимент или просто корреляция? Может ли это объяснить третья переменная? Может ли причина действовать в обратную сторону?",
+    "words": [
+      [
+        "correlation",
+        "корреляция, взаимосвязь"
+      ],
+      [
+        "causation",
+        "причинность"
+      ],
+      [
+        "to cause",
+        "вызывать, быть причиной"
+      ],
+      [
+        "variable",
+        "переменная"
+      ],
+      [
+        "random assignment",
+        "случайное распределение"
+      ],
+      [
+        "independent variable",
+        "независимая переменная"
+      ],
+      [
+        "dependent variable",
+        "зависимая переменная"
+      ],
+      [
+        "headline",
+        "заголовок"
+      ]
+    ],
+    "example": "The study found a correlation between sleep and grades, but it did not prove that sleep causes better grades.",
+    "example_ru": "Исследование нашло связь между сном и оценками, но не доказало, что сон приводит к лучшим оценкам.",
+    "question": "What is the third variable in the ice cream and drowning example?",
+    "question_ru": "Какая третья переменная в примере с мороженым и утоплениями?",
+    "answer": "Hot weather — it increases both ice cream sales and swimming.",
+    "answer_ru": "Жаркая погода — она увеличивает и продажи мороженого, и купание.",
+    "teaser": "Продажи мороженого и утопления растут одновременно. Виновато мороженое? Учимся читать научные заголовки и не попадаться на ловушку «корреляция = причина». Сегодня в PRO.",
+    "image_prompt": "two simple line graphs rising together side by side, one decorated with an ice cream cone shape and the other with a wave shape, a big sun above both"
+  },
+  {
+    "id": 11,
+    "topic": "Research methods",
+    "title": "The replication crisis",
+    "title_ru": "Кризис воспроизводимости",
+    "hook": "In 2015 scientists repeated 100 psychology studies. The results were a shock.",
+    "hook_ru": "В 2015 году учёные повторили 100 психологических исследований. Результат шокировал.",
+    "text": "A scientific result is strong only if other scientists can repeat the study and get a similar result. This is called replication. In the 2010s psychology discovered that many famous findings did not replicate.\n\nIn 2015 a large team called the Open Science Collaboration repeated 100 studies published in top psychology journals. In the original papers, almost all results were statistically significant. In the repeated studies, only about 36 percent were. The effects that did replicate were, on average, about half as strong.\n\nSome popular ideas were hit hard. \"Power posing\" — standing like a superhero to change your hormones — did not show reliable hormonal effects in larger studies. \"Ego depletion\", the idea that willpower is like a battery that runs out, also failed in a big multi-lab test.\n\nWhy did this happen? Small samples, pressure to publish exciting results, and flexible data analysis that made random noise look like a discovery.\n\nThe good news: psychology reacted. Today many researchers pre-register their plans before collecting data, share their data openly and run bigger studies. This crisis made the science more honest.\n\nFor you as a reader, the lesson is: one exciting study is a hint, not a fact. Trust findings that have been repeated many times.",
+    "text_ru": "Научный результат надёжен, только если другие учёные могут повторить исследование и получить похожий результат. Это называется воспроизведением (репликацией). В 2010‑х психология обнаружила, что многие знаменитые открытия не воспроизводятся.\n\nВ 2015 году большая команда под названием Open Science Collaboration повторила 100 исследований, опубликованных в ведущих психологических журналах. В исходных статьях почти все результаты были статистически значимыми. В повторных исследованиях — только около 36 процентов. А эффекты, которые всё же повторились, в среднем оказались примерно вдвое слабее.\n\nПострадали некоторые популярные идеи. «Позы силы» — стоять как супергерой, чтобы изменить гормоны, — не показали надёжного влияния на гормоны в более крупных исследованиях. «Истощение эго» — идея, что сила воли похожа на батарейку, которая разряжается, — тоже провалилась в большой проверке сразу в нескольких лабораториях.\n\nПочему так произошло? Маленькие выборки, давление публиковать яркие результаты и гибкий анализ данных, из‑за которого случайный шум выглядел как открытие.\n\nХорошая новость: психология отреагировала. Сегодня многие исследователи заранее регистрируют свои планы до сбора данных, открыто публикуют данные и проводят более крупные исследования. Кризис сделал науку честнее.\n\nДля вас как читателя вывод такой: одно яркое исследование — это подсказка, а не факт. Доверяйте результатам, которые повторялись много раз.",
+    "words": [
+      [
+        "replication",
+        "воспроизведение (повтор) исследования"
+      ],
+      [
+        "finding",
+        "результат, открытие"
+      ],
+      [
+        "statistically significant",
+        "статистически значимый"
+      ],
+      [
+        "reliable",
+        "надёжный"
+      ],
+      [
+        "sample",
+        "выборка"
+      ],
+      [
+        "to publish",
+        "публиковать"
+      ],
+      [
+        "to pre-register",
+        "заранее зарегистрировать"
+      ],
+      [
+        "willpower",
+        "сила воли"
+      ]
+    ],
+    "example": "The finding sounded amazing, but it failed to replicate in a larger sample.",
+    "example_ru": "Результат звучал потрясающе, но не воспроизвёлся на большей выборке.",
+    "question": "About what percentage of the 100 repeated studies gave significant results again?",
+    "question_ru": "Какой процент из 100 повторённых исследований снова дал значимые результаты?",
+    "answer": "About 36 percent.",
+    "answer_ru": "Около 36 процентов.",
+    "teaser": "Учёные повторили 100 известных психологических исследований — и подтвердилась лишь треть. «Позы силы» и «батарейка силы воли» не прошли проверку. Что это значит для нас — сегодня в PRO.",
+    "image_prompt": "a row of identical glass laboratory flasks where only a few are glowing softly and the rest are empty, clean minimal laboratory shelf"
+  },
+  {
+    "id": 12,
+    "topic": "Biological basis",
+    "title": "The neuron: how your brain talks",
+    "title_ru": "Нейрон: как разговаривает мозг",
+    "hook": "About 86 billion cells, and each one is a tiny messenger.",
+    "hook_ru": "Около 86 миллиардов клеток — и каждая из них крошечный посыльный.",
+    "text": "Your brain contains about 86 billion neurons, the nerve cells that carry information. Each neuron has three main parts. The dendrites are short branches that receive signals. The cell body processes them. The axon is a long fibre that sends the signal further, sometimes over a distance of a metre.\n\nInside the neuron the message is electrical. When the input is strong enough, the neuron fires an action potential, a quick electrical impulse. It works on an all-or-none principle: a neuron either fires completely or does not fire at all, like a light switch rather than a dimmer.\n\nBetween neurons there is a tiny gap called the synapse. Here the message becomes chemical. The axon releases molecules called neurotransmitters, which cross the gap and attach to receptors on the next cell. Some neurotransmitters excite the next neuron, others calm it down.\n\nNeurons are not fixed wiring. When two neurons are often active together, their connection becomes stronger. Neuroscientists summarise this idea, first proposed by Donald Hebb, as \"neurons that fire together wire together\". This is the biological basis of learning and habits.\n\nSo every time you repeat a new English word, you are literally strengthening a physical path in your brain.",
+    "text_ru": "В вашем мозге около 86 миллиардов нейронов — нервных клеток, которые передают информацию. У каждого нейрона три основные части. Дендриты — короткие отростки, которые принимают сигналы. Тело клетки их обрабатывает. Аксон — длинное волокно, которое передаёт сигнал дальше, иногда на расстояние до метра.\n\nВнутри нейрона сообщение электрическое. Когда входной сигнал достаточно сильный, нейрон «выстреливает» потенциалом действия — быстрым электрическим импульсом. Это работает по принципу «всё или ничего»: нейрон либо срабатывает полностью, либо не срабатывает вовсе, как выключатель, а не как регулятор яркости.\n\nМежду нейронами есть крошечный зазор — синапс. Здесь сообщение становится химическим. Аксон выпускает молекулы — нейромедиаторы, которые пересекают зазор и присоединяются к рецепторам следующей клетки. Одни нейромедиаторы возбуждают следующий нейрон, другие успокаивают его.\n\nНейроны — не застывшая проводка. Когда два нейрона часто активны вместе, связь между ними усиливается. Нейробиологи кратко формулируют эту идею, впервые предложенную Дональдом Хеббом, так: «нейроны, которые срабатывают вместе, связываются вместе». Это биологическая основа обучения и привычек.\n\nТак что каждый раз, повторяя новое английское слово, вы буквально укрепляете физический путь в своём мозге.",
+    "words": [
+      [
+        "neuron",
+        "нейрон"
+      ],
+      [
+        "dendrite",
+        "дендрит"
+      ],
+      [
+        "axon",
+        "аксон"
+      ],
+      [
+        "action potential",
+        "потенциал действия"
+      ],
+      [
+        "all-or-none",
+        "всё или ничего"
+      ],
+      [
+        "synapse",
+        "синапс"
+      ],
+      [
+        "neurotransmitter",
+        "нейромедиатор"
+      ],
+      [
+        "receptor",
+        "рецептор"
+      ]
+    ],
+    "example": "The signal travels down the axon and jumps across the synapse as a chemical message.",
+    "example_ru": "Сигнал проходит по аксону и перескакивает через синапс в виде химического сообщения.",
+    "question": "What does the all-or-none principle mean?",
+    "question_ru": "Что означает принцип «всё или ничего»?",
+    "answer": "A neuron either fires completely or does not fire at all.",
+    "answer_ru": "Нейрон либо срабатывает полностью, либо не срабатывает вовсе.",
+    "teaser": "86 миллиардов клеток, электричество и химия — и всё это прямо сейчас, пока вы читаете. Как устроен нейрон и почему повторение слов буквально меняет мозг. Сегодня в PRO.",
+    "image_prompt": "a glowing stylized neuron with branching dendrites and a long axon reaching to another neuron, small sparks at the connection, dark blue background with soft light"
+  },
+  {
+    "id": 13,
+    "topic": "Biological basis",
+    "title": "Luria's three brain units",
+    "title_ru": "Три функциональных блока мозга по Лурии",
+    "hook": "A Soviet neuropsychologist explained the brain with three simple jobs.",
+    "hook_ru": "Советский нейропсихолог объяснил работу мозга через три простые задачи.",
+    "text": "Alexander Luria (1902–1977) was one of the founders of neuropsychology. Working with soldiers who had brain injuries during the Second World War, he noticed that damage to different areas caused very different problems. He proposed that the brain works as three functional units that always cooperate.\n\nThe first unit regulates energy and wakefulness. It includes the brainstem and deep structures. If it works poorly, a person becomes sleepy, slow and unable to stay focused, even if all other abilities are intact.\n\nThe second unit receives, processes and stores information. It is located in the back of the cortex: the occipital lobes for vision, the temporal lobes for hearing, the parietal lobes for touch and space. Damage here can make it hard to recognise objects or understand speech.\n\nThe third unit plans, controls and checks our actions. It is the frontal lobes, especially the prefrontal cortex. People with frontal damage may start a task and lose the goal, repeat the same action again and again, or act impulsively.\n\nLuria's main idea is still important today: complex mental functions, such as reading or solving a problem, are not located in one single spot. They are built from the work of several units, like an orchestra in which every section plays its own part.",
+    "text_ru": "Александр Лурия (1902–1977) — один из основателей нейропсихологии. Работая с солдатами, получившими ранения мозга во время Второй мировой войны, он заметил, что повреждение разных зон вызывает очень разные проблемы. Он предположил, что мозг работает как три функциональных блока, которые всегда взаимодействуют.\n\nПервый блок регулирует энергию и бодрствование. В него входят ствол мозга и глубинные структуры. Если он работает плохо, человек становится сонным, медленным и не может удерживать внимание, даже если все остальные способности сохранены.\n\nВторой блок принимает, перерабатывает и хранит информацию. Он расположен в задних отделах коры: затылочные доли — зрение, височные — слух, теменные — осязание и пространство. Повреждение здесь может затруднить узнавание предметов или понимание речи.\n\nТретий блок планирует, контролирует и проверяет наши действия. Это лобные доли, особенно префронтальная кора. Люди с повреждением лобных долей могут начать задачу и потерять цель, повторять одно и то же действие снова и снова или действовать импульсивно.\n\nГлавная идея Лурии важна и сегодня: сложные психические функции, например чтение или решение задачи, не находятся в одной точке. Они складываются из работы нескольких блоков, как оркестр, в котором каждая группа играет свою партию.",
+    "words": [
+      [
+        "neuropsychology",
+        "нейропсихология"
+      ],
+      [
+        "brain injury",
+        "травма мозга"
+      ],
+      [
+        "functional unit",
+        "функциональный блок"
+      ],
+      [
+        "wakefulness",
+        "бодрствование"
+      ],
+      [
+        "cortex",
+        "кора (мозга)"
+      ],
+      [
+        "frontal lobes",
+        "лобные доли"
+      ],
+      [
+        "intact",
+        "сохранный, неповреждённый"
+      ],
+      [
+        "impulsively",
+        "импульсивно"
+      ]
+    ],
+    "example": "After the injury his memory was intact, but planning a simple trip became very hard for him.",
+    "example_ru": "После травмы его память осталась сохранной, но спланировать даже простую поездку стало очень трудно.",
+    "question": "Which of Luria's units plans and controls our actions, and where is it?",
+    "question_ru": "Какой блок по Лурии планирует и контролирует действия и где он находится?",
+    "answer": "The third unit, located in the frontal lobes (especially the prefrontal cortex).",
+    "answer_ru": "Третий блок, в лобных долях (особенно в префронтальной коре).",
+    "teaser": "Мозг как оркестр из трёх секций: энергия, информация и контроль. Простая и до сих пор рабочая модель советского нейропсихолога Александра Лурии. Сегодня в PRO.",
+    "image_prompt": "a stylized human brain divided into three softly colored zones, each zone with a small orchestra instrument shape, harmonious composition"
+  },
+  {
+    "id": 14,
+    "topic": "Biological basis",
+    "title": "The left brain / right brain myth",
+    "title_ru": "Миф о «левополушарных» и «правополушарных»",
+    "hook": "Are you a logical left-brain or a creative right-brain person? Neither.",
+    "hook_ru": "Вы логичный «левополушарный» или творческий «правополушарный»? Ни то ни другое.",
+    "text": "The two hemispheres of the brain are not identical. This part of the story is true. In most people, the left hemisphere plays the leading role in language: producing and understanding speech. The right hemisphere is often more involved in recognising faces, spatial attention and the emotional tone of speech. Scientists call this lateralisation.\n\nMuch of this knowledge comes from split-brain research by Roger Sperry and Michael Gazzaniga in the 1960s. They studied patients whose connection between the hemispheres, the corpus callosum, had been cut to treat severe epilepsy. In special tests, each half of the brain seemed to process information separately.\n\nThe myth starts when this is turned into a personality test. Popular articles say that \"left-brained\" people are logical and \"right-brained\" people are creative. In 2013 a team at the University of Utah analysed brain scans of more than 1,000 people. They found no evidence that some people use one hemisphere more than the other overall.\n\nIn a healthy brain the two hemispheres constantly exchange information through millions of fibres. Creativity needs logic, and logic needs imagination. Writing a poem or solving an equation uses networks on both sides.\n\nSo if a test online tells you that you are \"right-brained\", enjoy it as entertainment, not as science.",
+    "text_ru": "Два полушария мозга не одинаковы. Эта часть истории правдива. У большинства людей левое полушарие играет ведущую роль в речи: в её порождении и понимании. Правое полушарие чаще больше участвует в узнавании лиц, пространственном внимании и восприятии эмоционального тона речи. Учёные называют это латерализацией.\n\nМногое из этого известно благодаря исследованиям «расщеплённого мозга» Роджера Сперри и Майкла Газзаниги в 1960‑х. Они изучали пациентов, у которых связь между полушариями — мозолистое тело — была рассечена для лечения тяжёлой эпилепсии. В специальных тестах каждая половина мозга, казалось, обрабатывала информацию отдельно.\n\nМиф начинается, когда это превращают в тест личности. Популярные статьи пишут, что «левополушарные» люди логичны, а «правополушарные» — творческие. В 2013 году команда Университета Юты проанализировала снимки мозга более 1000 человек. Они не нашли доказательств, что одни люди в целом используют одно полушарие больше другого.\n\nВ здоровом мозге полушария постоянно обмениваются информацией через миллионы волокон. Творчеству нужна логика, а логике — воображение. Написание стихотворения и решение уравнения используют сети с обеих сторон.\n\nТак что если онлайн‑тест скажет, что вы «правополушарный», воспринимайте это как развлечение, а не как науку.",
+    "words": [
+      [
+        "hemisphere",
+        "полушарие"
+      ],
+      [
+        "lateralisation",
+        "латерализация"
+      ],
+      [
+        "spatial",
+        "пространственный"
+      ],
+      [
+        "corpus callosum",
+        "мозолистое тело"
+      ],
+      [
+        "epilepsy",
+        "эпилепсия"
+      ],
+      [
+        "myth",
+        "миф"
+      ],
+      [
+        "brain scan",
+        "снимок мозга"
+      ],
+      [
+        "imagination",
+        "воображение"
+      ]
+    ],
+    "example": "Language is lateralised to the left hemisphere in most right-handed people.",
+    "example_ru": "У большинства правшей речь латерализована в левом полушарии.",
+    "question": "What did the 2013 Utah study of over 1,000 brains find?",
+    "question_ru": "Что обнаружило исследование 2013 года в Юте на более чем 1000 мозгов?",
+    "answer": "No evidence that people are overall \"left-brained\" or \"right-brained\".",
+    "answer_ru": "Никаких доказательств, что люди в целом бывают «левополушарными» или «правополушарными».",
+    "teaser": "Вы «левополушарный логик» или «правополушарный творец»? Учёные проверили снимки мозга 1000+ человек. Спойлер: такого деления нет. Что правда о полушариях — сегодня в PRO.",
+    "image_prompt": "a brain made of two halves, one with geometric shapes and one with flowing paint shapes, connected by many glowing bridges in the middle"
+  },
+  {
+    "id": 15,
+    "topic": "Biological basis",
+    "title": "Dopamine is not the pleasure molecule",
+    "title_ru": "Дофамин — не «молекула удовольствия»",
+    "hook": "Dopamine is less about enjoying and more about wanting.",
+    "hook_ru": "Дофамин — это не столько про удовольствие, сколько про желание.",
+    "text": "In popular media dopamine is often called the \"pleasure chemical\". Social networks, sweets and shopping supposedly give us a \"dopamine hit\". The real science is more interesting.\n\nNeuroscientist Kent Berridge showed that we should separate two processes: wanting and liking. In experiments with rats, when dopamine was blocked, the animals still showed signs of enjoying sweet taste, but they stopped working to get it. Dopamine seems to drive motivation — the urge to go and get something — more than the pleasure itself.\n\nAnother key discovery came from Wolfram Schultz in the 1990s. He recorded dopamine neurons in monkeys. When a reward came unexpectedly, the neurons fired strongly. When the monkey learned that a signal predicted the reward, the neurons fired at the signal instead. And when the expected reward did not come, their activity dropped. This is called a reward prediction error: dopamine tells the brain \"better or worse than expected\".\n\nThis explains why notifications are so powerful. You never know whether the next message will be interesting, so the uncertainty keeps the wanting system busy.\n\nPractical idea: if you want to stick to a new habit, make progress visible and slightly surprising — for example, track your learning streak and give yourself small, unexpected rewards.",
+    "text_ru": "В популярных медиа дофамин часто называют «химией удовольствия». Соцсети, сладости и покупки якобы дают нам «дозу дофамина». Настоящая наука интереснее.\n\nНейробиолог Кент Берридж показал, что нужно разделять два процесса: «хотеть» и «нравиться». В экспериментах с крысами, когда дофамин блокировали, животные всё ещё показывали признаки удовольствия от сладкого вкуса, но переставали прилагать усилия, чтобы его получить. Похоже, дофамин запускает мотивацию — стремление пойти и добыть что‑то, — а не само удовольствие.\n\nЕщё одно ключевое открытие сделал Вольфрам Шульц в 1990‑х. Он записывал активность дофаминовых нейронов у обезьян. Когда награда приходила неожиданно, нейроны сильно активировались. Когда обезьяна узнавала, что сигнал предсказывает награду, нейроны начинали срабатывать уже на сигнал. А когда ожидаемая награда не приходила, их активность падала. Это называется ошибкой предсказания награды: дофамин сообщает мозгу «лучше или хуже, чем ожидалось».\n\nЭто объясняет, почему уведомления так сильно действуют. Вы никогда не знаете, будет ли следующее сообщение интересным, и эта неопределённость держит систему «хотения» в работе.\n\nПрактическая идея: если хотите закрепить новую привычку, сделайте прогресс видимым и немного неожиданным — например, отмечайте серию дней учёбы и давайте себе небольшие неожиданные награды.",
+    "words": [
+      [
+        "dopamine",
+        "дофамин"
+      ],
+      [
+        "motivation",
+        "мотивация"
+      ],
+      [
+        "urge",
+        "сильное желание, побуждение"
+      ],
+      [
+        "to block",
+        "блокировать"
+      ],
+      [
+        "unexpectedly",
+        "неожиданно"
+      ],
+      [
+        "reward prediction error",
+        "ошибка предсказания награды"
+      ],
+      [
+        "uncertainty",
+        "неопределённость"
+      ],
+      [
+        "streak",
+        "серия (дней подряд)"
+      ]
+    ],
+    "example": "I don't even enjoy scrolling, but I still want to check my phone — that's dopamine at work.",
+    "example_ru": "Мне даже не нравится листать ленту, но я всё равно хочу проверить телефон — это работает дофамин.",
+    "question": "According to Berridge, is dopamine more about wanting or liking?",
+    "question_ru": "По Берриджу, дофамин больше про «хотеть» или про «нравиться»?",
+    "answer": "Wanting — it drives motivation more than pleasure itself.",
+    "answer_ru": "Про «хотеть» — он запускает мотивацию больше, чем само удовольствие.",
+    "teaser": "Дофамин называют «молекулой удовольствия», но учёные показали: он про «хочу», а не про «нравится». И это объясняет, почему так тянет проверить телефон. Сегодня в PRO.",
+    "image_prompt": "a hand reaching toward a softly glowing gift box on a shelf, with small sparkles around the box, warm cozy lighting"
+  },
+  {
+    "id": 16,
+    "topic": "Biological basis",
+    "title": "Cortisol: the stress hormone",
+    "title_ru": "Кортизол: гормон стресса",
+    "hook": "Stress is not your enemy. Chronic stress is.",
+    "hook_ru": "Стресс — не враг. Враг — хронический стресс.",
+    "text": "When you face a challenge — an exam, a deadline, a difficult conversation — your body starts a stress response. Two systems work together. The fast one releases adrenaline within seconds: your heart beats faster and you breathe more quickly. The slower one is the HPA axis, a chain from the hypothalamus to the pituitary gland to the adrenal glands, which releases cortisol within minutes.\n\nCortisol is not bad by itself. It raises blood sugar to give you energy, sharpens attention for a short time and helps the body deal with the challenge. It also follows a daily rhythm: it is usually highest soon after waking up and lowest late in the evening.\n\nThe problem is chronic stress, when the alarm system stays on for weeks or months. Long-term high stress is linked to poor sleep, weaker immunity, problems with memory and a higher risk of depression and anxiety.\n\nWhat helps? Research supports several simple tools: regular physical activity, enough sleep, social support from people you trust, and slow breathing with a long exhale, which activates the calming part of the nervous system.\n\nThere is also a mental trick. Studies by Jeremy Jamieson showed that people who were told that stress symptoms help performance did better in stressful tasks. A racing heart can be fuel, not only a warning.",
+    "text_ru": "Когда вы сталкиваетесь с вызовом — экзаменом, дедлайном, трудным разговором, — тело запускает стрессовую реакцию. Работают две системы. Быстрая выделяет адреналин за секунды: сердце бьётся чаще, дыхание ускоряется. Более медленная — ось ГГН, цепочка от гипоталамуса к гипофизу и надпочечникам, которая за минуты выделяет кортизол.\n\nСам по себе кортизол не плохой. Он повышает уровень сахара в крови, чтобы дать энергию, ненадолго обостряет внимание и помогает организму справиться с вызовом. У него есть и суточный ритм: обычно он выше всего вскоре после пробуждения и ниже всего поздно вечером.\n\nПроблема — хронический стресс, когда система тревоги остаётся включённой неделями или месяцами. Длительный высокий стресс связан с плохим сном, ослабленным иммунитетом, проблемами с памятью и повышенным риском депрессии и тревожности.\n\nЧто помогает? Исследования поддерживают несколько простых инструментов: регулярную физическую активность, достаточный сон, поддержку людей, которым вы доверяете, и медленное дыхание с длинным выдохом, которое включает успокаивающую часть нервной системы.\n\nЕсть и психологический приём. Исследования Джереми Джеймисона показали: люди, которым объясняли, что симптомы стресса помогают работать, лучше справлялись со стрессовыми задачами. Колотящееся сердце может быть топливом, а не только сигналом тревоги.",
+    "words": [
+      [
+        "challenge",
+        "вызов, трудная задача"
+      ],
+      [
+        "stress response",
+        "стрессовая реакция"
+      ],
+      [
+        "adrenaline",
+        "адреналин"
+      ],
+      [
+        "adrenal glands",
+        "надпочечники"
+      ],
+      [
+        "chronic",
+        "хронический"
+      ],
+      [
+        "immunity",
+        "иммунитет"
+      ],
+      [
+        "exhale",
+        "выдох"
+      ],
+      [
+        "anxiety",
+        "тревожность"
+      ]
+    ],
+    "example": "Before the interview she took five slow breaths with a long exhale and felt calmer.",
+    "example_ru": "Перед собеседованием она сделала пять медленных вдохов с длинным выдохом и почувствовала себя спокойнее.",
+    "question": "When is cortisol usually highest during the day?",
+    "question_ru": "Когда в течение дня уровень кортизола обычно самый высокий?",
+    "answer": "Soon after waking up in the morning.",
+    "answer_ru": "Вскоре после утреннего пробуждения.",
+    "teaser": "Стресс — не враг: кортизол даёт энергию и фокус. Опасен хронический стресс. Как отличить одно от другого и какие простые приёмы реально работают — сегодня в PRO.",
+    "image_prompt": "a person sitting calmly by a window with steam rising from a cup, outside a storm of abstract shapes, inside soft calm light"
+  },
+  {
+    "id": 17,
+    "topic": "Biological basis",
+    "title": "Genes and environment: what twins teach us",
+    "title_ru": "Гены и среда: чему учат близнецы",
+    "hook": "Nature or nurture? The honest scientific answer is: both, always.",
+    "hook_ru": "Природа или воспитание? Честный научный ответ: и то и другое, всегда.",
+    "text": "How much of our personality and abilities comes from genes, and how much from the environment? Psychologists study this with twins. Identical twins share almost 100 percent of their genes, while fraternal twins share about 50 percent, like ordinary siblings. If identical twins are more similar in some trait than fraternal twins, genes probably play a role.\n\nA huge 2015 analysis led by Tinca Polderman combined twin studies from fifty years, covering more than 14 million twin pairs. Across all the traits studied, the average heritability was about 49 percent. In other words, both genes and environment matter, often almost equally.\n\nBut heritability is easy to misunderstand. It describes differences in a group of people, not one person. If the heritability of height is high, it does not mean that your height is \"80 percent genes and 20 percent food\". It means that in that population, much of the variation between people is linked to genetic differences.\n\nHeritability can also change with the environment. When everyone gets good food and schools, genetic differences become more visible. When conditions are poor, the environment explains more.\n\nFinally, genes are not destiny. They influence probabilities, not fixed outcomes. Your daily choices, relationships and learning still shape who you become.",
+    "text_ru": "Какая часть нашей личности и способностей идёт от генов, а какая — от среды? Психологи изучают это на близнецах. Однояйцевые близнецы имеют почти 100 процентов общих генов, а разнояйцевые — около 50 процентов, как обычные братья и сёстры. Если однояйцевые близнецы похожи по какому‑то признаку сильнее, чем разнояйцевые, вероятно, гены играют роль.\n\nОгромный анализ 2015 года под руководством Тинки Полдерман объединил исследования близнецов за пятьдесят лет, охватив более 14 миллионов пар. По всем изученным признакам средняя наследуемость составила около 49 процентов. Иначе говоря, важны и гены, и среда, причём часто почти поровну.\n\nНо наследуемость легко понять неправильно. Она описывает различия в группе людей, а не одного человека. Если наследуемость роста высокая, это не значит, что ваш рост — «80 процентов генов и 20 процентов еды». Это значит, что в данной популяции большая часть различий между людьми связана с генетическими различиями.\n\nНаследуемость может меняться в зависимости от среды. Когда у всех хорошее питание и школы, генетические различия становятся заметнее. Когда условия плохие, больше объясняет среда.\n\nИ наконец, гены — не приговор. Они влияют на вероятности, а не на заранее заданный результат. Ваши ежедневные выборы, отношения и обучение по‑прежнему определяют, кем вы станете.",
+    "words": [
+      [
+        "identical twins",
+        "однояйцевые близнецы"
+      ],
+      [
+        "fraternal twins",
+        "разнояйцевые близнецы"
+      ],
+      [
+        "sibling",
+        "брат или сестра"
+      ],
+      [
+        "trait",
+        "черта, признак"
+      ],
+      [
+        "heritability",
+        "наследуемость"
+      ],
+      [
+        "environment",
+        "среда"
+      ],
+      [
+        "variation",
+        "изменчивость, разброс"
+      ],
+      [
+        "destiny",
+        "судьба, предопределённость"
+      ]
+    ],
+    "example": "Heritability tells us about differences in a population, not about a single person.",
+    "example_ru": "Наследуемость говорит о различиях в популяции, а не об одном человеке.",
+    "question": "What was the average heritability across traits in the 2015 twin analysis?",
+    "question_ru": "Какой была средняя наследуемость признаков в анализе близнецов 2015 года?",
+    "answer": "About 49 percent — genes and environment matter almost equally.",
+    "answer_ru": "Около 49 процентов — гены и среда важны почти поровну.",
+    "teaser": "Природа или воспитание? Учёные проанализировали 14 миллионов пар близнецов и получили ответ, который удивляет. Плюс главная ошибка в понимании слова «наследуемость». Сегодня в PRO.",
+    "image_prompt": "two similar young plants growing side by side in different pots, one in sunlight and one in shade, a subtle DNA spiral shape in the background"
+  },
+  {
+    "id": 18,
+    "topic": "Sensation",
+    "title": "Thresholds: the limits of our senses",
+    "title_ru": "Пороги: границы наших ощущений",
+    "hook": "Why you notice one extra kilo in your bag but not one extra gram.",
+    "hook_ru": "Почему вы замечаете лишний килограмм в сумке, но не лишний грамм.",
+    "text": "Our senses have limits. The absolute threshold is the weakest stimulus that we can detect about half of the time. Classic estimates say that on a clear dark night a person can see a candle flame from many kilometres away, and in a quiet room can hear a watch ticking at six metres. These are rough examples, but they show how sensitive we are.\n\nThe difference threshold, also called the just noticeable difference, is the smallest change we can notice. In the 1830s Ernst Weber found an elegant rule: the noticeable difference is a constant proportion of the original stimulus, not a fixed amount. This is Weber's law.\n\nFor lifted weights, the proportion is roughly 2 percent. If you hold 100 grams, you may notice an extra 2 grams. If you hold 10 kilograms, you need about 200 grams more to feel the difference. The bigger the starting point, the bigger the change must be.\n\nWeber's law appears in everyday life. A price rise of 50 tenge feels big on a cup of coffee but invisible on a car. One more voice is noticeable in a quiet room but not at a concert.\n\nMarketers use this knowledge too. Companies sometimes make a product slightly smaller while keeping the same package and price, hoping the change stays below your difference threshold.",
+    "text_ru": "У наших чувств есть пределы. Абсолютный порог — это самый слабый раздражитель, который мы можем обнаружить примерно в половине случаев. Классические оценки говорят, что ясной тёмной ночью человек может увидеть пламя свечи за многие километры, а в тихой комнате — услышать тиканье часов с шести метров. Это грубые примеры, но они показывают, насколько мы чувствительны.\n\nРазностный порог, или едва заметное различие, — это самое маленькое изменение, которое мы можем заметить. В 1830‑х Эрнст Вебер нашёл изящное правило: заметное различие — это постоянная доля исходного раздражителя, а не фиксированная величина. Это закон Вебера.\n\nДля поднимаемого веса эта доля примерно 2 процента. Если вы держите 100 граммов, вы можете заметить лишние 2 грамма. Если держите 10 килограммов, нужно около 200 граммов сверху, чтобы почувствовать разницу. Чем больше исходная величина, тем больше должно быть изменение.\n\nЗакон Вебера встречается в повседневной жизни. Подорожание на 50 тенге ощутимо для чашки кофе, но незаметно для машины. Ещё один голос слышен в тихой комнате, но не на концерте.\n\nЭтим знанием пользуются и маркетологи. Компании иногда делают продукт чуть меньше, сохраняя упаковку и цену, в надежде, что изменение останется ниже вашего разностного порога.",
+    "words": [
+      [
+        "sense",
+        "орган чувств, чувство"
+      ],
+      [
+        "absolute threshold",
+        "абсолютный порог"
+      ],
+      [
+        "stimulus",
+        "раздражитель, стимул"
+      ],
+      [
+        "to detect",
+        "обнаружить"
+      ],
+      [
+        "just noticeable difference",
+        "едва заметное различие"
+      ],
+      [
+        "proportion",
+        "доля, пропорция"
+      ],
+      [
+        "sensitive",
+        "чувствительный"
+      ],
+      [
+        "package",
+        "упаковка"
+      ]
+    ],
+    "example": "The chocolate bar got 10 percent smaller, but the change was below most buyers' difference threshold.",
+    "example_ru": "Шоколадка стала на 10 процентов меньше, но изменение оказалось ниже разностного порога большинства покупателей.",
+    "question": "According to Weber's law, how much extra weight would you need to notice with 10 kg (about 2%)?",
+    "question_ru": "По закону Вебера, сколько лишнего веса нужно, чтобы заметить разницу при 10 кг (около 2%)?",
+    "answer": "About 200 grams.",
+    "answer_ru": "Около 200 граммов.",
+    "teaser": "Почему шоколадка может «похудеть» на 10%, а вы не заметите? Всё дело в законе Вебера — изящном правиле о пределах наших ощущений. Сегодня в PRO.",
+    "image_prompt": "an old-fashioned balance scale with a small feather on one side and a small stone on the other, a single candle glowing in a dark landscape in the background"
+  },
+  {
+    "id": 19,
+    "topic": "Sensation",
+    "title": "Sensory adaptation",
+    "title_ru": "Сенсорная адаптация",
+    "hook": "You cannot smell your own home. Here is why that is a feature, not a bug.",
+    "hook_ru": "Вы не чувствуете запах собственного дома. И это не баг, а полезная функция.",
+    "text": "Have you noticed that you stop feeling your clothes a few minutes after you put them on? Or that a smell in a new room disappears after a while? This is sensory adaptation: a decrease in sensitivity to a stimulus that does not change.\n\nOur nervous system is built to report changes, not constant conditions. Receptors and neurons respond strongly when a stimulus appears, and then their response gradually becomes weaker. This saves energy and attention for things that might be important, such as a new sound or a sudden movement.\n\nSmell adapts very quickly. This is why many people cannot smell their own home or perfume, while guests notice it immediately. Temperature adapts too: water that feels cold when you first jump into a lake feels comfortable a few minutes later. Try this simple experiment: put one hand in warm water and the other in cold water for a minute, then put both into the same lukewarm water. One hand will feel cold and the other warm.\n\nVision has a special trick. Our eyes make tiny automatic movements all the time. If an image is artificially fixed on the same spot of the retina, it starts to fade. Constant small movements keep the picture fresh.\n\nAdaptation also has a psychological side. We quickly get used to good things too, like a new phone or a higher salary. Psychologists call this hedonic adaptation.",
+    "text_ru": "Вы замечали, что перестаёте чувствовать одежду через несколько минут после того, как её надели? Или что запах в новой комнате через какое‑то время исчезает? Это сенсорная адаптация — снижение чувствительности к раздражителю, который не меняется.\n\nНаша нервная система устроена так, чтобы сообщать об изменениях, а не о постоянных условиях. Рецепторы и нейроны сильно реагируют, когда раздражитель появляется, а затем их ответ постепенно ослабевает. Так экономятся энергия и внимание для того, что может быть важным, например нового звука или внезапного движения.\n\nОбоняние адаптируется очень быстро. Поэтому многие не чувствуют запах своего дома или своих духов, а гости замечают его сразу. Температура тоже адаптируется: вода, которая кажется холодной, когда вы только прыгнули в озеро, через несколько минут кажется комфортной. Попробуйте простой эксперимент: держите одну руку в тёплой воде, а другую в холодной в течение минуты, затем опустите обе в одну и ту же чуть тёплую воду. Одной руке будет холодно, а другой — тепло.\n\nУ зрения есть особый приём. Глаза постоянно делают крошечные автоматические движения. Если изображение искусственно закрепить на одном и том же месте сетчатки, оно начинает исчезать. Постоянные мелкие движения сохраняют картинку свежей.\n\nУ адаптации есть и психологическая сторона. Мы быстро привыкаем и к хорошему — к новому телефону или более высокой зарплате. Психологи называют это гедонистической адаптацией.",
+    "words": [
+      [
+        "sensory adaptation",
+        "сенсорная адаптация"
+      ],
+      [
+        "decrease",
+        "снижение"
+      ],
+      [
+        "constant",
+        "постоянный"
+      ],
+      [
+        "gradually",
+        "постепенно"
+      ],
+      [
+        "sudden",
+        "внезапный"
+      ],
+      [
+        "lukewarm",
+        "чуть тёплый"
+      ],
+      [
+        "retina",
+        "сетчатка"
+      ],
+      [
+        "to get used to",
+        "привыкнуть к"
+      ]
+    ],
+    "example": "At first the noise from the street annoyed me, but after a week I got used to it.",
+    "example_ru": "Сначала шум с улицы меня раздражал, но через неделю я к нему привык.",
+    "question": "Why can't many people smell their own home?",
+    "question_ru": "Почему многие не чувствуют запах собственного дома?",
+    "answer": "Because smell adapts quickly to a constant stimulus.",
+    "answer_ru": "Потому что обоняние быстро адаптируется к постоянному раздражителю.",
+    "teaser": "Гости чувствуют запах вашего дома, а вы — нет. Почему мозг «выключает» постоянные сигналы и как это связано с тем, что новый телефон быстро перестаёт радовать. Сегодня в PRO.",
+    "image_prompt": "two bowls of water side by side, one with ice cubes and one with gentle steam, two hands hovering above them, clean minimal kitchen table"
+  },
+  {
+    "id": 20,
+    "topic": "Perception",
+    "title": "Perception: your brain fills in the gaps",
+    "title_ru": "Восприятие: мозг дорисовывает картину",
+    "hook": "You do not see the world as it is. You see your brain's best guess.",
+    "hook_ru": "Вы видите не мир как он есть, а лучшую догадку своего мозга.",
+    "text": "Sensation is the raw data that reaches our senses. Perception is how the brain organises and interprets this data. And perception is never a simple copy of reality.\n\nPsychologists describe two directions of processing. Bottom-up processing starts with the details: lines, colours and sounds are combined into a whole. Top-down processing starts with our knowledge and expectations, which guide what we see. Both work at the same time.\n\nTop-down processing explains a classic demonstration: the same ambiguous symbol looks like the letter B between A and C, but like the number 13 between 12 and 14. The image is identical; the context changes the perception.\n\nIllusions show the same principle. In the Müller-Lyer illusion, two lines of equal length look different because of the arrow-like ends. In 2015 a photo of a dress divided the internet: some people saw it as blue and black, others as white and gold. One explanation is that people's brains made different assumptions about the lighting in the photo.\n\nThe Gestalt psychologists described rules the brain uses to organise what we see: we group things that are close together, things that look similar, and we complete incomplete shapes.\n\nThe practical lesson: when two people see the same event differently, it is not always because one is lying. Their brains may simply make different guesses.",
+    "text_ru": "Ощущение — это «сырые» данные, которые поступают к органам чувств. Восприятие — это то, как мозг упорядочивает и истолковывает эти данные. И восприятие никогда не бывает простой копией реальности.\n\nПсихологи описывают два направления обработки. Обработка «снизу вверх» начинается с деталей: линии, цвета и звуки складываются в целое. Обработка «сверху вниз» начинается с наших знаний и ожиданий, которые направляют то, что мы видим. Обе работают одновременно.\n\nОбработка «сверху вниз» объясняет классическую демонстрацию: один и тот же неоднозначный символ выглядит как буква B между A и C, но как число 13 между 12 и 14. Изображение одно и то же; контекст меняет восприятие.\n\nИллюзии показывают тот же принцип. В иллюзии Мюллера‑Лайера две линии одинаковой длины кажутся разными из‑за концов в форме стрелок. В 2015 году фото платья разделило интернет: одни видели его сине‑чёрным, другие — бело‑золотым. Одно из объяснений: мозг разных людей делал разные предположения об освещении на фото.\n\nГештальт‑психологи описали правила, по которым мозг организует увиденное: мы объединяем то, что находится рядом, то, что похоже, и достраиваем незавершённые фигуры.\n\nПрактический вывод: когда два человека видят одно и то же событие по‑разному, это не всегда значит, что кто‑то лжёт. Их мозг может просто делать разные догадки.",
+    "words": [
+      [
+        "sensation",
+        "ощущение"
+      ],
+      [
+        "perception",
+        "восприятие"
+      ],
+      [
+        "bottom-up processing",
+        "обработка «снизу вверх»"
+      ],
+      [
+        "top-down processing",
+        "обработка «сверху вниз»"
+      ],
+      [
+        "ambiguous",
+        "неоднозначный"
+      ],
+      [
+        "context",
+        "контекст"
+      ],
+      [
+        "illusion",
+        "иллюзия"
+      ],
+      [
+        "assumption",
+        "предположение"
+      ]
+    ],
+    "example": "Because of the context, I read the blurry word as \"coffee\" even though half the letters were missing.",
+    "example_ru": "Из‑за контекста я прочитал размытое слово как «кофе», хотя половины букв не было.",
+    "question": "What is the difference between bottom-up and top-down processing?",
+    "question_ru": "Чем обработка «снизу вверх» отличается от обработки «сверху вниз»?",
+    "answer": "Bottom-up starts from details; top-down starts from knowledge and expectations.",
+    "answer_ru": "«Снизу вверх» начинается с деталей; «сверху вниз» — со знаний и ожиданий.",
+    "teaser": "Сине‑чёрное или бело‑золотое? Почему в 2015 году одно платье поссорило интернет и как мозг «дорисовывает» реальность. Сегодня в PRO — восприятие и иллюзии.",
+    "image_prompt": "classic optical illusion style composition with two equal horizontal lines with arrow ends, abstract shapes forming an incomplete triangle that the eye completes, soft pastel"
+  },
+  {
+    "id": 21,
+    "topic": "Attention",
+    "title": "Inattentional blindness: the invisible gorilla",
+    "title_ru": "Слепота невнимания: невидимая горилла",
+    "hook": "Half of the viewers missed a gorilla walking right through the scene.",
+    "hook_ru": "Половина зрителей не заметила гориллу, которая прошла прямо через кадр.",
+    "text": "In 1999 psychologists Daniel Simons and Christopher Chabris made one of the most famous videos in psychology. Viewers watched two teams passing basketballs and had to count the passes made by the players in white. In the middle of the video, a person in a gorilla costume walked into the scene, stopped, beat their chest and walked away.\n\nAbout half of the viewers did not see the gorilla at all. When they watched the video again, many could not believe it was the same recording. This phenomenon is called inattentional blindness: when our attention is focused on one task, we can miss something obvious that we are not expecting.\n\nAttention works like a spotlight with limited power. It makes the chosen information clear and leaves the rest in the dark. This is useful: without selective attention we would be overwhelmed by thousands of details every second. But the price is that we are blind to a lot.\n\nInattentional blindness has serious consequences. Drivers who talk on the phone, even with a hands-free device, are more likely to miss pedestrians or traffic signs. Experts are not immune either: in one study, many radiologists looking for nodules in lung scans missed a small picture of a gorilla inserted into the image.\n\nThe lesson is humbling: we notice much less than we think. When something is important, do one thing at a time.",
+    "text_ru": "В 1999 году психологи Дэниел Саймонс и Кристофер Шабри сняли одно из самых знаменитых видео в психологии. Зрители смотрели, как две команды передают баскетбольные мячи, и должны были считать передачи игроков в белом. В середине видео в кадр входил человек в костюме гориллы, останавливался, бил себя в грудь и уходил.\n\nПримерно половина зрителей вообще не увидела гориллу. Посмотрев видео ещё раз, многие не могли поверить, что это та же запись. Это явление называется слепотой невнимания: когда наше внимание сосредоточено на одной задаче, мы можем пропустить что‑то очевидное, чего не ожидаем.\n\nВнимание работает как прожектор ограниченной мощности. Оно делает выбранную информацию ясной и оставляет остальное в темноте. Это полезно: без избирательного внимания нас бы захлестнули тысячи деталей каждую секунду. Но цена в том, что мы слепы ко многому.\n\nУ слепоты невнимания серьёзные последствия. Водители, которые разговаривают по телефону, даже через гарнитуру, чаще пропускают пешеходов или дорожные знаки. Эксперты тоже не защищены: в одном исследовании многие рентгенологи, искавшие узелки на снимках лёгких, пропустили маленькое изображение гориллы, вставленное в снимок.\n\nВывод отрезвляющий: мы замечаем гораздо меньше, чем думаем. Когда что‑то важно, делайте одно дело за раз.",
+    "words": [
+      [
+        "attention",
+        "внимание"
+      ],
+      [
+        "inattentional blindness",
+        "слепота невнимания"
+      ],
+      [
+        "to count",
+        "считать"
+      ],
+      [
+        "obvious",
+        "очевидный"
+      ],
+      [
+        "selective attention",
+        "избирательное внимание"
+      ],
+      [
+        "overwhelmed",
+        "перегруженный, ошеломлённый"
+      ],
+      [
+        "pedestrian",
+        "пешеход"
+      ],
+      [
+        "consequence",
+        "последствие"
+      ]
+    ],
+    "example": "She was so focused on her phone that she walked past her best friend without noticing him.",
+    "example_ru": "Она так увлеклась телефоном, что прошла мимо лучшего друга, не заметив его.",
+    "question": "What task were viewers given in the gorilla video?",
+    "question_ru": "Какое задание получали зрители видео с гориллой?",
+    "answer": "To count the passes made by the players in white.",
+    "answer_ru": "Считать передачи мяча игроков в белом.",
+    "teaser": "Горилла прошла прямо через кадр — и половина зрителей её не заметила. Знаменитый эксперимент о том, как мало мы на самом деле видим. Сегодня в PRO.",
+    "image_prompt": "a friendly cartoon gorilla shape standing calmly in the middle of a group of abstract people passing balls, soft flat colors, playful"
   }
 ]
