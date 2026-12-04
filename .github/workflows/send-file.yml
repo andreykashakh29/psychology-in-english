@@ -1,0 +1,35 @@
+name: Send file to channel
+
+on:
+  workflow_dispatch:
+    inputs:
+      path:
+        description: "Файл в репозитории"
+        default: "promo/free-3-lessons.pdf"
+      caption_file:
+        description: "Файл с подписью"
+        default: "promo/welcome.txt"
+      chat:
+        description: "free или pro"
+        default: "free"
+      pin:
+        description: "Закрепить"
+        type: boolean
+        default: true
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Send
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          FREE_CHANNEL: ${{ secrets.FREE_CHANNEL }}
+          PRO_CHANNEL: ${{ secrets.PRO_CHANNEL }}
+        run: |
+          python send_file.py --path "${{ inputs.path }}" --chat "${{ inputs.chat }}" \
+            --caption-file "${{ inputs.caption_file }}" ${{ inputs.pin && '--pin' || '' }}
