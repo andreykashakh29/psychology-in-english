@@ -24,6 +24,9 @@ TOKEN = os.environ["BOT_TOKEN"]
 FREE = os.environ["FREE_CHANNEL"]
 PRO = os.environ["PRO_CHANNEL"]
 ADMIN = os.environ.get("ADMIN_CHAT_ID", "")
+PREVIEW = os.environ.get("PREVIEW") == "true" and ADMIN  # пробный пост только админу
+if PREVIEW:
+    PRO = FREE = ADMIN
 API = f"https://api.telegram.org/bot{TOKEN}"
 WARN_LEFT = 5
 LIMIT = 3900       # лимит Telegram 4096 знаков, оставляем запас
@@ -140,6 +143,10 @@ def main():
         upload("sendDocument", "document", PRO, out, "📎 Конспект недели — сохрани или распечатай",
                "application/pdf")
         out.unlink()
+
+    if PREVIEW:
+        print(f"Предпросмотр урока {lesson['id']} отправлен админу")
+        return
 
     state["next"] = i + 1
     state_path.write_text(json.dumps(state), encoding="utf-8")

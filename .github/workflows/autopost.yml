@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "0 6 * * *"   # 06:00 UTC = 11:00 Алматы
   workflow_dispatch:       # кнопка ручного запуска
+    inputs:
+      preview:
+        description: "Только предпросмотр: прислать следующий урок админу в личку"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -26,6 +31,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          PREVIEW: ${{ inputs.preview }}
         run: python autopost.py
       - name: Save progress
         run: |
