@@ -1,0 +1,48 @@
+name: Build book
+
+on:
+  workflow_dispatch:
+    inputs:
+      first:
+        description: "С какого поста"
+        default: "6"
+      last:
+        description: "По какой пост"
+        default: "25"
+      title:
+        description: "Название"
+        default: "Book 1"
+      subtitle:
+        description: "Подзаголовок"
+        default: "Foundations and research methods"
+
+permissions:
+  contents: write
+
+jobs:
+  book:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install reportlab pillow
+      - name: Build
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: |
+          mkdir -p books
+          python build_book.py --from "${{ inputs.first }}" --to "${{ inputs.last }}" \
+            --title "${{ inputs.title }}" --subtitle "${{ inputs.subtitle }}" \
+            --out "books/Psychology-in-English-${{ inputs.title }}.pdf"
+      - name: Save
+        run: |
+          git config user.name "lesson-bot"
+          git config user.email "lesson-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Book: ${{ inputs.title }}"
+          git pull --rebase
+          git push
