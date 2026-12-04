@@ -1,0 +1,128 @@
+[
+  {
+    "id": 1,
+    "topic": "Cognitive biases",
+    "title": "Confirmation bias",
+    "title_ru": "Предвзятость подтверждения",
+    "text": "Confirmation bias is our tendency to notice and remember information that supports what we already believe. At the same time, we ignore facts that go against our opinion. For example, if you think a colleague is lazy, you will remember every time they were late, but forget the days they worked hard. This bias feels comfortable, because it protects our view of the world. To fight it, ask yourself: \"What evidence would prove me wrong?\" and then look for it on purpose.",
+    "words": [
+      ["tendency", "склонность"],
+      ["evidence", "доказательство, факты"],
+      ["to support", "подтверждать, поддерживать"],
+      ["to ignore", "игнорировать"],
+      ["on purpose", "намеренно"]
+    ],
+    "example": "She only reads news that agrees with her views — that's classic confirmation bias.",
+    "question": "What question can help you fight confirmation bias?",
+    "answer": "\"What evidence would prove me wrong?\" — and then actively look for that evidence.",
+    "teaser": "Why do we remember only the facts that agree with us? Today's word: confirmation bias (предвзятость подтверждения). Full lesson with vocabulary and exercise — in PRO."
+  },
+  {
+    "id": 2,
+    "topic": "Cognitive biases",
+    "title": "Anchoring effect",
+    "title_ru": "Эффект якоря",
+    "text": "The anchoring effect happens when the first number or fact we see strongly influences our next decisions. Shops use it all the time: a jacket marked \"was $200, now $120\" looks cheap, even if $120 is a normal price. The first number, $200, becomes an anchor. The anchor works even when it is clearly random. Before you make a decision about money, try to find your own reference point first, instead of accepting the one you are given.",
+    "words": [
+      ["anchor", "якорь"],
+      ["to influence", "влиять"],
+      ["decision", "решение"],
+      ["random", "случайный"],
+      ["reference point", "точка отсчёта"]
+    ],
+    "example": "The seller started at a very high price to set an anchor for the negotiation.",
+    "question": "Why does \"was $200, now $120\" make a price look cheap?",
+    "answer": "Because $200 works as an anchor, and we compare the new price with it instead of with the real value.",
+    "teaser": "Why does \"was $200, now $120\" feel like a great deal? Meet the anchoring effect (эффект якоря). The full lesson is waiting in PRO."
+  },
+  {
+    "id": 3,
+    "topic": "Cognitive biases",
+    "title": "Availability heuristic",
+    "title_ru": "Эвристика доступности",
+    "text": "The availability heuristic is a mental shortcut: we judge how common something is by how easily examples come to mind. After watching news about a plane crash, many people feel that flying is dangerous, although statistically it is one of the safest ways to travel. Dramatic events are easy to remember, so they seem more frequent than they are. When you feel worried about a risk, check the real numbers before you trust your feelings.",
+    "words": [
+      ["shortcut", "короткий путь, упрощение"],
+      ["to judge", "оценивать, судить"],
+      ["to come to mind", "приходить в голову"],
+      ["frequent", "частый"],
+      ["although", "хотя"]
+    ],
+    "example": "Because of the availability heuristic, people often overestimate rare but dramatic risks.",
+    "question": "Why do plane crashes seem more common than they really are?",
+    "answer": "They are dramatic and easy to remember, so examples come to mind quickly and seem frequent.",
+    "teaser": "Is flying really dangerous, or does it just feel that way? Today: the availability heuristic. Vocabulary and exercise — in PRO."
+  },
+  {
+    "id": 4,
+    "topic": "Cognitive biases",
+    "title": "Negativity bias",
+    "title_ru": "Негативная предвзятость",
+    "text": "Negativity bias means that bad experiences affect us more strongly than good ones of the same size. One rude comment can ruin a day full of compliments. Scientists think this helped our ancestors survive: noticing danger was more important than noticing pleasant things. Today it can make us too pessimistic. A simple habit helps: every evening, write down three good things that happened during the day, even small ones.",
+    "words": [
+      ["to affect", "влиять, затрагивать"],
+      ["rude", "грубый"],
+      ["to ruin", "испортить"],
+      ["ancestors", "предки"],
+      ["to survive", "выживать"]
+    ],
+    "example": "Ten good reviews and one bad one — and he only talks about the bad one. That's negativity bias.",
+    "question": "Why might negativity bias have helped our ancestors?",
+    "answer": "Noticing danger was more important for survival than noticing pleasant things.",
+    "teaser": "Why does one rude comment ruin a whole good day? Today: negativity bias. Full lesson in PRO."
+  },
+  {
+    "id": 5,
+    "topic": "Cognitive biases",
+    "title": "Sunk cost fallacy",
+    "title_ru": "Ошибка невозвратных затрат",
+    "text": "The sunk cost fallacy is the habit of continuing something only because we have already invested time, money or effort in it. Imagine you paid for a boring film and stay until the end, although you would be happier leaving. The money is gone either way, so it should not affect your choice. A good question to ask is: \"If I were starting today, would I choose this?\" If the answer is no, it may be time to stop.",
+    "words": [
+      ["sunk cost", "невозвратные затраты"],
+      ["fallacy", "ошибка (в рассуждении)"],
+      ["to invest", "вкладывать"],
+      ["effort", "усилие"],
+      ["either way", "в любом случае"]
+    ],
+    "example": "He kept repairing his old car because of the sunk cost fallacy — he had already spent so much on it.",
+    "question": "Which question helps you avoid the sunk cost fallacy?",
+    "answer": "\"If I were starting today, would I choose this?\"",
+    "teaser": "Ever finished a boring film just because you paid for the ticket? That's the sunk cost fallacy. Learn the words in PRO."
+  },
+  {
+    "id": 6,
+    "topic": "Social psychology",
+    "title": "Spotlight effect",
+    "title_ru": "Эффект прожектора",
+    "text": "The spotlight effect is the feeling that other people notice our mistakes and appearance much more than they really do. In one famous study, students wore an embarrassing T-shirt into a room. They expected about half of the people to notice it, but far fewer actually did. Most people are busy thinking about themselves. Remembering this can make you more relaxed when you speak English and make small mistakes.",
+    "words": [
+      ["spotlight", "прожектор, луч света"],
+      ["appearance", "внешность"],
+      ["embarrassing", "неловкий, постыдный"],
+      ["to expect", "ожидать"],
+      ["relaxed", "расслабленный, спокойный"]
+    ],
+    "example": "Don't worry about your accent — it's just the spotlight effect, nobody is judging you.",
+    "question": "How can the spotlight effect help you speak English with more confidence?",
+    "answer": "Other people notice our mistakes much less than we think, so we can relax and speak.",
+    "teaser": "Afraid to make mistakes in English? People notice them less than you think. Today: the spotlight effect, in PRO."
+  },
+  {
+    "id": 7,
+    "topic": "Habits",
+    "title": "The habit loop",
+    "title_ru": "Петля привычки",
+    "text": "Many researchers describe a habit as a loop with three parts: a cue, a routine and a reward. The cue is a trigger, like your phone vibrating. The routine is the action, like checking messages. The reward is the pleasant feeling you get. To build a new habit, connect it to a clear cue, keep the routine small, and give yourself a reward. For example: after morning coffee (cue), learn five English words (routine), then mark the day in a calendar (reward).",
+    "words": [
+      ["cue", "сигнал, подсказка"],
+      ["routine", "привычное действие"],
+      ["reward", "награда"],
+      ["trigger", "триггер, пусковой сигнал"],
+      ["to build a habit", "выработать привычку"]
+    ],
+    "example": "Putting my running shoes by the door is the cue for my morning run.",
+    "question": "Name the three parts of the habit loop.",
+    "answer": "Cue, routine and reward.",
+    "teaser": "How do habits really work? Cue → routine → reward. Build your English habit with today's PRO lesson."
+  }
+]

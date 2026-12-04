@@ -1,0 +1,33 @@
+name: Daily lesson
+
+on:
+  schedule:
+    - cron: "0 6 * * *"   # 06:00 UTC = 11:00 Алматы
+  workflow_dispatch:       # кнопка ручного запуска
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install reportlab
+      - name: Publish lesson
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          FREE_CHANNEL: ${{ secrets.FREE_CHANNEL }}
+          PRO_CHANNEL: ${{ secrets.PRO_CHANNEL }}
+          ADMIN_CHAT_ID: ${{ secrets.ADMIN_CHAT_ID }}
+        run: python autopost.py
+      - name: Save progress
+        run: |
+          git config user.name "lesson-bot"
+          git config user.email "lesson-bot@users.noreply.github.com"
+          git add state.json
+          git diff --cached --quiet || git commit -m "Next lesson"
+          git push
