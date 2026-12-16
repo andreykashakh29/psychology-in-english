@@ -18,7 +18,10 @@ a = ap.parse_args()
 
 chat = os.environ["FREE_CHANNEL"] if a.chat == "free" else os.environ["PRO_CHANNEL"]
 caption = Path(a.caption_file).read_text(encoding="utf-8").strip() if a.caption_file else ""
-res = upload("sendDocument", "document", chat, Path(a.path), caption[:1000], "application/pdf")
+path = Path(a.path)
+if not path.exists():  # платные файлы (книги) лежат в приватном репозитории
+    path = Path(os.environ.get("COURSE_DIR") or ".") / a.path
+res = upload("sendDocument", "document", chat, path, caption[:1000], "application/pdf")
 print(json.dumps({"ok": res.get("ok")}))
 if a.pin and res.get("ok"):
     print(call("pinChatMessage", {"chat_id": chat, "message_id": res["result"]["message_id"],

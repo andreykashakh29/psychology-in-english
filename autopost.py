@@ -18,6 +18,8 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 HERE = Path(__file__).parent
+# Платные уроки лежат в отдельном приватном репозитории; Actions кладёт его в папку из COURSE_DIR
+CONTENT = Path(os.environ.get("COURSE_DIR") or HERE)
 IMAGES = HERE / "images"
 ALMATY = timezone(timedelta(hours=5))
 TOKEN = os.environ["BOT_TOKEN"]
@@ -108,7 +110,12 @@ def pack(blocks):
 
 
 def main():
-    lessons = json.loads((HERE / "lessons.json").read_text(encoding="utf-8"))
+    lessons_path = CONTENT / "lessons.json"
+    if not lessons_path.exists():
+        if ADMIN:
+            send_text(ADMIN, "⚠️ Не найден lessons.json: проверь приватный репозиторий с уроками и ключ CONTENT_DEPLOY_KEY")
+        raise SystemExit(f"Нет файла {lessons_path}")
+    lessons = json.loads(lessons_path.read_text(encoding="utf-8"))
     state_path = HERE / "state.json"
     state = json.loads(state_path.read_text(encoding="utf-8"))
     i = state["next"]

@@ -1,3 +1,7 @@
 __pycache__/
 *.pyc
 week-*.pdf
+# платный курс хранится в приватном репозитории psychology-in-english-content
+content/
+lessons.json
+books/

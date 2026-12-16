@@ -6,6 +6,7 @@
 """
 import argparse
 import json
+import os
 from pathlib import Path
 
 from reportlab.lib import colors
@@ -19,6 +20,7 @@ from reportlab.platypus import (Image, PageBreak, Paragraph, SimpleDocTemplate,
                                 Spacer, Table, TableStyle)
 
 HERE = Path(__file__).parent
+CONTENT = Path(os.environ.get("COURSE_DIR") or HERE)  # приватные уроки
 FONTS = HERE / "fonts"
 ACCENT = colors.HexColor("#3B5BA9")
 SOFT = colors.HexColor("#EEF2FA")
@@ -132,7 +134,7 @@ def main():
     parser.add_argument("--out", default="lessons.pdf")
     args = parser.parse_args()
 
-    lessons = json.loads((HERE / "lessons.json").read_text(encoding="utf-8"))
+    lessons = json.loads((CONTENT / "lessons.json").read_text(encoding="utf-8"))
     chosen = [l for l in lessons if args.first <= l["id"] <= args.last]
     if not chosen:
         raise SystemExit("Нет уроков в этом диапазоне")

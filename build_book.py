@@ -6,6 +6,7 @@
 """
 import argparse
 import json
+import os
 from pathlib import Path
 
 from PIL import Image as PILImage
@@ -21,6 +22,7 @@ from reportlab.platypus import (CondPageBreak, Image, KeepTogether, NextPageTemp
                                 TableStyle, BaseDocTemplate, Frame)
 
 HERE = Path(__file__).parent
+CONTENT = Path(os.environ.get("COURSE_DIR") or HERE)  # приватные уроки
 IMAGES = HERE / "images"
 FONTS = HERE / "fonts"
 NAVY = colors.HexColor("#2E3F78")
@@ -180,7 +182,7 @@ def main():
     ap.add_argument("--out", default="book.pdf")
     ap.add_argument("--no-gen", action="store_true", help="не генерировать недостающие картинки")
     a = ap.parse_args()
-    lessons = [l for l in json.loads((HERE / "lessons.json").read_text(encoding="utf-8"))
+    lessons = [l for l in json.loads((CONTENT / "lessons.json").read_text(encoding="utf-8"))
                if a.first <= l["id"] <= a.last]
     if not a.no_gen:
         ensure_images(lessons)
