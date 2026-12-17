@@ -6,49 +6,65 @@
 """
 import argparse
 import json
+import tempfile
 from pathlib import Path
 
-from PIL import Image as PILImage
+from PIL import Image as PILImage, ImageDraw
 from reportlab.lib import colors
 from reportlab.lib.enums import TA_CENTER
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.pdfmetrics import registerFontFamily
 from reportlab.pdfbase.ttfonts import TTFont
-from reportlab.platypus import (CondPageBreak, Image, KeepTogether, NextPageTemplate,
-                                PageBreak, PageTemplate, Paragraph, Spacer, Table,
-                                TableStyle, BaseDocTemplate, Frame)
+from reportlab.platypus import (BaseDocTemplate, CondPageBreak, Flowable, Frame, Image,
+                                KeepTogether, NextPageTemplate, PageBreak, PageTemplate,
+                                Paragraph, Spacer, Table, TableStyle)
+from reportlab.platypus.tableofcontents import TableOfContents
 
 HERE = Path(__file__).parent
 IMAGES = HERE / "images"
 FONTS = HERE / "fonts"
-NAVY = colors.HexColor("#2E3F78")
-ACCENT = colors.HexColor("#7A5CAA")
-SOFT = colors.HexColor("#F1EEF8")
-GREY = colors.HexColor("#666666")
+
+# Палитра: глубокий синий, фиолетовый и тёплый коралл (под пастельные иллюстрации)
+NAVY = colors.HexColor("#26335F")
+VIOLET = colors.HexColor("#7A5CAA")
+CORAL = colors.HexColor("#EE8A6A")
+SOFT = colors.HexColor("#F3F0FA")
+CREAM = colors.HexColor("#FBF6EF")
+MINT = colors.HexColor("#EAF5F0")
+INK = colors.HexColor("#22252E")
+GREY = colors.HexColor("#6E6A78")
+LINE = colors.HexColor("#D9D3E6")
 
 pdfmetrics.registerFont(TTFont("Body", str(FONTS / "DejaVuSans.ttf")))
 pdfmetrics.registerFont(TTFont("Body-Bold", str(FONTS / "DejaVuSans-Bold.ttf")))
-from reportlab.pdfbase.pdfmetrics import registerFontFamily
 registerFontFamily("Body", normal="Body", bold="Body-Bold", italic="Body", boldItalic="Body-Bold")
 
-P = lambda name, **kw: ParagraphStyle(name, fontName=kw.pop("font", "Body"), **kw)
+P = lambda name, **kw: ParagraphStyle(name, fontName=kw.pop("font", "Body"), textColor=kw.pop("textColor", INK), **kw)
 S = {
-    "h1": P("h1", font="Body-Bold", fontSize=20, leading=25, textColor=NAVY),
-    "ru": P("ru", fontSize=12, leading=16, textColor=GREY),
-    "tag": P("tag", fontSize=9, leading=12, textColor=ACCENT),
-    "h2": P("h2", font="Body-Bold", fontSize=11.5, leading=16, textColor=NAVY, spaceBefore=8, spaceAfter=3),
-    "body": P("body", fontSize=10.5, leading=15.5),
-    "rubody": P("rubody", fontSize=9.5, leading=13.5, textColor=colors.HexColor("#444444")),
-    "small": P("small", fontSize=9, leading=12, textColor=GREY),
-    "toc": P("toc", fontSize=10.5, leading=17),
+    "h1": P("h1", font="Body-Bold", fontSize=21, leading=26, textColor=NAVY),
+    "lead": P("lead", fontSize=10.5, leading=15, textColor=GREY),
+    "h2": P("h2", font="Body-Bold", fontSize=9, leading=12, textColor=VIOLET, spaceBefore=9, spaceAfter=4),
+    "body": P("body", fontSize=10.5, leading=16),
+    "hook": P("hook", font="Body-Bold", fontSize=12.5, leading=18, textColor=NAVY),
+    "hookru": P("hookru", fontSize=9.5, leading=13.5, textColor=GREY),
+    "quote": P("quote", fontSize=10.5, leading=15.5, textColor=NAVY),
+    "rubody": P("rubody", fontSize=9.3, leading=13.6, textColor=colors.HexColor("#4A4655")),
+    "small": P("small", fontSize=8.8, leading=12, textColor=GREY),
+    "word": P("word", font="Body-Bold", fontSize=10, leading=13, textColor=NAVY),
+    "wordru": P("wordru", fontSize=9, leading=12, textColor=GREY),
+    "step": P("step", fontSize=10.5, leading=15),
     "center": P("center", fontSize=11, leading=16, alignment=TA_CENTER, textColor=GREY),
+    "toc": P("toc", fontSize=10.5, leading=19, textColor=INK),
 }
+
+TMP = Path(tempfile.mkdtemp(prefix="book-"))
 
 
 def esc(t):
-    return t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+    return str(t or "").replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
 
 def ensure_images(lessons):
@@ -60,114 +76,302 @@ def ensure_images(lessons):
             print(l["id"], make_image(l, p))
 
 
-def cover(lessons, out):
-    """Обложка 1240×1754 (A4 при 150 dpi): мозаика 2×2 из иллюстраций."""
-    W, H = 1240, 1754
-    img = PILImage.new("RGB", (W, H), (46, 63, 120))
+def rounded(src, radius=0.08, size=900):
+    """Картинка со скруглёнными углами (PNG с прозрачностью)."""
+    out = TMP / (Path(src).stem + f"-r{size}.png")
+    if not out.exists():
+        im = PILImage.open(src).convert("RGB")
+        side = min(im.size)
+        im = im.crop(((im.width - side) // 2, (im.height - side) // 2,
+                      (im.width + side) // 2, (im.height + side) // 2)).resize((size, size))
+        mask = PILImage.new("L", (size, size), 0)
+        ImageDraw.Draw(mask).rounded_rectangle((0, 0, size - 1, size - 1), int(size * radius), fill=255)
+        im.putalpha(mask)
+        im.save(out)
+    return str(out)
+
+
+def grad_rect(c, x, y, w, h, r, c1, c2, horizontal=True):
+    c.saveState()
+    p = c.beginPath()
+    p.roundRect(x, y, w, h, r)
+    c.clipPath(p, stroke=0, fill=0)
+    if horizontal:
+        c.linearGradient(x, y, x + w, y, (c1, c2), extend=True)
+    else:
+        c.linearGradient(x, y + h, x, y, (c1, c2), extend=True)
+    c.restoreState()
+
+
+class Band(Flowable):
+    """Шапка урока: градиентная плашка с номером, темой и названием."""
+
+    def __init__(self, no, topic, title, title_ru):
+        super().__init__()
+        self.no, self.topic, self.title, self.title_ru = no, topic, title, title_ru
+        self.key = f"lesson-{no}"
+
+    def wrap(self, aw, ah):
+        self.w = aw
+        self.pt = Paragraph(esc(self.title), P("bt", font="Body-Bold", fontSize=19, leading=23, textColor=colors.white))
+        self.pr = Paragraph(esc(self.title_ru), P("br", fontSize=10.5, leading=14, textColor=colors.HexColor("#E7E1F5")))
+        tw = aw - 44 * mm
+        self.ht = self.pt.wrap(tw, ah)[1]
+        self.hr = self.pr.wrap(tw, ah)[1]
+        self.h = max(34 * mm, self.ht + self.hr + 20 * mm)
+        return aw, self.h
+
+    def draw(self):
+        c = self.canv
+        grad_rect(c, 0, 0, self.w, self.h, 5 * mm, NAVY, VIOLET)
+        c.saveState()
+        c.setFillColor(colors.Color(1, 1, 1, alpha=0.07))
+        c.circle(self.w - 8 * mm, self.h - 2 * mm, 22 * mm, fill=1, stroke=0)
+        c.circle(self.w - 30 * mm, -6 * mm, 14 * mm, fill=1, stroke=0)
+        # номер урока
+        c.setFillAlpha(1)
+        c.setFillColor(colors.white)
+        c.setFont("Body-Bold", 30)
+        c.drawCentredString(17 * mm, self.h - 19 * mm, f"{self.no:02d}")
+        c.setFont("Body", 7)
+        c.drawCentredString(17 * mm, self.h - 24 * mm, "LESSON")
+        c.setStrokeColor(colors.Color(1, 1, 1, alpha=0.35))
+        c.line(33 * mm, 6 * mm, 33 * mm, self.h - 6 * mm)
+        # тема-чип
+        topic = self.topic.upper()[:48]
+        c.setFont("Body-Bold", 7.2)
+        tw = c.stringWidth(topic, "Body-Bold", 7.2) + 6 * mm
+        c.setFillColor(CORAL)
+        c.roundRect(38 * mm, self.h - 10.5 * mm, tw, 5.2 * mm, 2.6 * mm, fill=1, stroke=0)
+        c.setFillColor(colors.white)
+        c.drawString(41 * mm, self.h - 8.9 * mm, topic)
+        c.restoreState()
+        self.pt.drawOn(c, 38 * mm, self.h - 13 * mm - self.ht)
+        self.pr.drawOn(c, 38 * mm, self.h - 14.5 * mm - self.ht - self.hr)
+
+
+class Lines(Flowable):
+    """Линейки для письменного ответа."""
+
+    def __init__(self, n=3, gap=8 * mm):
+        super().__init__()
+        self.n, self.gap = n, gap
+
+    def wrap(self, aw, ah):
+        self.w = aw
+        return aw, self.n * self.gap
+
+    def draw(self):
+        c = self.canv
+        c.setStrokeColor(LINE)
+        c.setDash(1, 2)
+        for i in range(self.n):
+            c.line(0, i * self.gap + 1, self.w, i * self.gap + 1)
+
+
+class Dot(Flowable):
+    """Номер в цветном кружке."""
+
+    def __init__(self, text, color=VIOLET, d=8 * mm):
+        super().__init__()
+        self.text, self.color, self.d = text, color, d
+
+    def wrap(self, aw, ah):
+        return self.d, self.d
+
+    def draw(self):
+        c = self.canv
+        c.setFillColor(self.color)
+        c.circle(self.d / 2, self.d / 2, self.d / 2, fill=1, stroke=0)
+        c.setFillColor(colors.white)
+        c.setFont("Body-Bold", self.d * 0.42)
+        c.drawCentredString(self.d / 2, self.d / 2 - self.d * 0.15, self.text)
+
+
+def panel(rows, bg, stripe=None, widths=None, pad=9):
+    t = Table(rows, colWidths=widths, cornerRadii=[3 * mm] * 4)
+    st = [("BACKGROUND", (0, 0), (-1, -1), bg), ("VALIGN", (0, 0), (-1, -1), "TOP"),
+          ("LEFTPADDING", (0, 0), (-1, -1), pad), ("RIGHTPADDING", (0, 0), (-1, -1), pad),
+          ("TOPPADDING", (0, 0), (-1, -1), pad - 2), ("BOTTOMPADDING", (0, 0), (-1, -1), pad - 1)]
+    if stripe is not None:
+        st.append(("LINEBEFORE", (0, 0), (0, -1), 3, stripe))
+    t.setStyle(TableStyle(st))
+    return t
+
+
+def word_grid(words, width):
+    cells = [[Paragraph(esc(en), S["word"]), Paragraph(esc(ru), S["wordru"])] for en, ru in words]
+    rows = []
+    for i in range(0, len(cells), 2):
+        pair = cells[i:i + 2]
+        rows.append(pair + [[""]] * (2 - len(pair)))
+    t = Table(rows, colWidths=[width / 2] * 2, cornerRadii=[3 * mm] * 4)
+    t.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), SOFT),
+                           ("INNERGRID", (0, 0), (-1, -1), 2.5, colors.white),
+                           ("VALIGN", (0, 0), (-1, -1), "TOP"),
+                           ("LEFTPADDING", (0, 0), (-1, -1), 9), ("TOPPADDING", (0, 0), (-1, -1), 6),
+                           ("BOTTOMPADDING", (0, 0), (-1, -1), 6)]))
+    return t
+
+
+class Doc(BaseDocTemplate):
+    def afterFlowable(self, f):
+        if isinstance(f, Band):
+            self.canv.bookmarkPage(f.key)
+            self.canv.addOutlineEntry(f"{f.no:02d}. {f.title}", f.key, 0)
+            self.notify("TOCEntry", (0, f"<b>{f.no:02d}</b>&nbsp;&nbsp;{esc(f.title)} "
+                                        f"<font color='#6E6A78'>· {esc(f.title_ru)}</font>", self.page, f.key))
+
+
+def cover_art(lessons):
     pics = [IMAGES / f"lesson-{l['id']:03d}.jpg" for l in lessons]
-    pics = [p for p in pics if p.exists()][:4]
-    s = W // 2
-    for i, p in enumerate(pics):
-        tile = PILImage.open(p).convert("RGB").resize((s, s))
-        img.paste(tile, ((i % 2) * s, (i // 2) * s))
-    img.save(out, "JPEG", quality=90)
+    return [p for p in pics if p.exists()]
 
 
 def build(lessons, title, subtitle, out_path):
-    tmp_cover = HERE / "_cover.jpg"
-    cover(lessons, tmp_cover)
+    pics = cover_art(lessons)
 
     def on_cover(c, doc):
         w, h = A4
-        c.drawImage(str(tmp_cover), 0, h - w * (1240 / 1240), width=w, height=w)
-        c.setFillColor(NAVY)
-        c.rect(0, 0, w, h - w, fill=1, stroke=0)
+        grad_rect(c, 0, 0, w, h, 0, NAVY, VIOLET, horizontal=False)
+        c.saveState()
+        c.setFillColor(colors.Color(1, 1, 1, alpha=0.06))
+        c.circle(w * 0.92, h * 0.86, 70 * mm, fill=1, stroke=0)
+        c.circle(w * 0.05, h * 0.30, 45 * mm, fill=1, stroke=0)
+        c.setFillColor(colors.Color(0.93, 0.54, 0.42, alpha=0.9))
+        c.circle(w * 0.80, h * 0.47, 9 * mm, fill=1, stroke=0)
+        c.restoreState()
+        if pics:
+            s = 118 * mm
+            x, y = (w - s) / 2, h - s - 30 * mm
+            c.setFillColor(colors.Color(1, 1, 1, alpha=0.18))
+            c.roundRect(x - 3 * mm, y - 3 * mm, s + 6 * mm, s + 6 * mm, 9 * mm, fill=1, stroke=0)
+            c.setFillAlpha(1)
+            c.drawImage(rounded(pics[0], 0.07), x, y, s, s, mask="auto")
+            ts = 30 * mm
+            for i, p in enumerate(pics[1:4]):
+                tx = w / 2 - 1.5 * ts - 5 * mm + i * (ts + 5 * mm)
+                c.drawImage(rounded(p, 0.12, 400), tx, 26 * mm, ts, ts, mask="auto")
+        c.setFillColor(CORAL)
+        c.setFont("Body-Bold", 10)
+        c.drawString(22 * mm, 112 * mm, "P S Y C H O L O G Y   I N   E N G L I S H")
         c.setFillColor(colors.white)
-        c.setFont("Body-Bold", 34)
-        c.drawString(20 * mm, (h - w) - 30 * mm, "Psychology in English")
-        c.setFont("Body-Bold", 22)
-        c.drawString(20 * mm, (h - w) - 45 * mm, title)
-        c.setFont("Body", 13)
-        c.drawString(20 * mm, (h - w) - 56 * mm, subtitle)
-        c.setFont("Body", 11)
-        c.drawString(20 * mm, 18 * mm,
-                     f"{len(lessons)} lessons · B1–B2 · English + Russian translation · answers")
+        c.setFont("Body-Bold", 40)
+        c.drawString(21 * mm, 95 * mm, title)
+        c.setFont("Body", 14)
+        c.setFillColor(colors.HexColor("#E3DDF3"))
+        c.drawString(22 * mm, 84 * mm, subtitle)
+        chips = [f"{len(lessons)} lessons", "B1–B2", "English + перевод", "answers"]
+        x = 22 * mm
+        c.setFont("Body-Bold", 8.5)
+        for t in chips:
+            tw = c.stringWidth(t, "Body-Bold", 8.5) + 8 * mm
+            c.setFillColor(colors.Color(1, 1, 1, alpha=0.16))
+            c.roundRect(x, 68 * mm, tw, 7 * mm, 3.5 * mm, fill=1, stroke=0)
+            c.setFillColor(colors.white)
+            c.drawString(x + 4 * mm, 70.4 * mm, t)
+            x += tw + 3 * mm
 
     def on_page(c, doc):
         w, h = A4
-        c.setStrokeColor(NAVY)
-        c.setLineWidth(1.2)
-        c.line(18 * mm, h - 13 * mm, w - 18 * mm, h - 13 * mm)
-        c.setFont("Body", 8.5)
+        grad_rect(c, 0, h - 5 * mm, w, 5 * mm, 0, NAVY, CORAL)
+        c.setFont("Body", 8)
         c.setFillColor(GREY)
-        c.drawString(18 * mm, 10 * mm, f"Psychology in English · {title}")
-        c.drawRightString(w - 18 * mm, 10 * mm, str(doc.page))
+        c.drawString(18 * mm, 10.5 * mm, f"Psychology in English · {title}")
+        c.setFillColor(SOFT)
+        c.circle(w - 21 * mm, 11.5 * mm, 4.2 * mm, fill=1, stroke=0)
+        c.setFillColor(VIOLET)
+        c.setFont("Body-Bold", 8.5)
+        c.drawCentredString(w - 21 * mm, 10.4 * mm, str(doc.page))
 
-    doc = BaseDocTemplate(str(out_path), pagesize=A4, title=f"Psychology in English — {title}",
-                          leftMargin=18 * mm, rightMargin=18 * mm, topMargin=18 * mm, bottomMargin=16 * mm)
+    doc = Doc(str(out_path), pagesize=A4, title=f"Psychology in English — {title}",
+              author="Psychology in English",
+              leftMargin=18 * mm, rightMargin=18 * mm, topMargin=17 * mm, bottomMargin=20 * mm)
     frame = Frame(doc.leftMargin, doc.bottomMargin, doc.width, doc.height, id="f")
     doc.addPageTemplates([PageTemplate(id="cover", frames=[frame], onPage=on_cover),
                           PageTemplate(id="page", frames=[frame], onPage=on_page)])
+    W = doc.width
 
     story = [NextPageTemplate("page"), PageBreak()]
-    # Как пользоваться
-    story += [Paragraph("How to use this book · Как работать с тетрадью", S["h1"]), Spacer(1, 4 * mm)]
-    for line in [
-        "1. Read the lesson in English first. Underline words you don't know.",
-        "2. Study the key words, then read the text again.",
-        "3. Answer the question in writing — in English.",
-        "4. Only now read the Russian translation and check yourself.",
-        "5. Check your answer at the end of the book.",
-        "",
-        "1. Сначала прочитайте урок на английском и подчеркните незнакомые слова.",
-        "2. Изучите ключевые слова и перечитайте текст.",
-        "3. Письменно ответьте на вопрос — по‑английски.",
-        "4. Только потом прочитайте перевод и проверьте себя.",
-        "5. Сверьтесь с ответами в конце тетради.",
-    ]:
-        story.append(Paragraph(esc(line) or "&nbsp;", S["body"]))
-    story += [PageBreak(), Paragraph("Contents · Содержание", S["h1"]), Spacer(1, 3 * mm)]
-    for i, l in enumerate(lessons, 1):
-        story.append(Paragraph(f"<b>{i:02d}.</b> {esc(l['title'])} — <font color='#666666'>{esc(l['title_ru'])}</font>", S["toc"]))
+    # Как работать с тетрадью
+    story += [Paragraph("How to use this book", S["h1"]),
+              Paragraph("Как работать с тетрадью", S["lead"]), Spacer(1, 7 * mm)]
+    steps = [("Read the lesson in English first. Underline words you don't know.",
+              "Сначала прочитайте урок на английском и подчеркните незнакомые слова."),
+             ("Study the key words, then read the text again.", "Изучите ключевые слова и перечитайте текст."),
+             ("Answer the question in writing — in English.", "Письменно ответьте на вопрос по‑английски."),
+             ("Only now read the Russian translation and check yourself.",
+              "Только потом прочитайте перевод и проверьте себя."),
+             ("Check your answer at the end of the book.", "Сверьтесь с ответами в конце тетради.")]
+    rows = [[Dot(str(i), [VIOLET, CORAL][i % 2]),
+             [Paragraph(esc(en), S["step"]), Paragraph(esc(ru), S["small"])]] for i, (en, ru) in enumerate(steps, 1)]
+    t = Table(rows, colWidths=[13 * mm, None])
+    t.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP"), ("BOTTOMPADDING", (0, 0), (-1, -1), 9),
+                           ("LEFTPADDING", (0, 0), (-1, -1), 0)]))
+    story += [t, Spacer(1, 6 * mm),
+              panel([[Paragraph("<b>Tip.</b> One lesson a day takes 20–30 minutes. "
+                                "Say the key words out loud: you remember them faster.<br/>"
+                                "<font color='#6E6A78'>Один урок в день — 20–30 минут. "
+                                "Проговаривайте ключевые слова вслух: так они запоминаются быстрее.</font>",
+                                S["body"])]], CREAM, CORAL)]
+
+    toc = TableOfContents(dotsMinLevel=0)
+    toc.levelStyles = [P("toc0", fontSize=9.6, leading=12.5, leftIndent=0, firstLineIndent=0,
+                         rightIndent=10 * mm, spaceBefore=2, textColor=INK)]
+    story += [PageBreak(), Paragraph("Contents", S["h1"]), Paragraph("Содержание", S["lead"]),
+              Spacer(1, 5 * mm), toc]
 
     for i, l in enumerate(lessons, 1):
-        story += [PageBreak(),
-                  Paragraph(f"LESSON {i:02d} · {esc(l.get('topic', '')).upper()}", S["tag"]),
-                  Spacer(1, 1.5 * mm), Paragraph(esc(l["title"]), S["h1"]),
-                  Paragraph(esc(l["title_ru"]), S["ru"]), Spacer(1, 4 * mm)]
+        story += [PageBreak(), Band(i, l.get("topic", ""), l["title"], l["title_ru"]), Spacer(1, 5 * mm)]
         img = IMAGES / f"lesson-{l['id']:03d}.jpg"
-        hook = Paragraph(f"<i>{esc(l.get('hook', ''))}</i>", S["body"])
+        hook = [Paragraph(esc(l.get("hook", "")), S["hook"])]
+        if l.get("hook_ru"):
+            hook += [Spacer(1, 2 * mm), Paragraph(esc(l["hook_ru"]), S["hookru"])]
         if img.exists():
-            t = Table([[Image(str(img), 62 * mm, 62 * mm), hook]], colWidths=[66 * mm, None])
-            t.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "MIDDLE")]))
-            story.append(t)
-        story.append(Spacer(1, 3 * mm))
+            ht = Table([[Image(rounded(img), 52 * mm, 52 * mm), hook]], colWidths=[57 * mm, None])
+            ht.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "MIDDLE"), ("LEFTPADDING", (0, 0), (-1, -1), 0)]))
+            story.append(ht)
+        else:
+            story += hook
+        story.append(Spacer(1, 4 * mm))
         for p in l["text"].split("\n\n"):
-            story += [Paragraph(esc(p.strip()), S["body"]), Spacer(1, 2 * mm)]
-        rows = [[Paragraph(f"<b>{esc(en)}</b>", S["body"]), Paragraph(esc(ru), S["body"])] for en, ru in l["words"]]
-        wt = Table(rows, colWidths=[62 * mm, None])
-        wt.setStyle(TableStyle([("ROWBACKGROUNDS", (0, 0), (-1, -1), [SOFT, colors.white]),
-                                ("TOPPADDING", (0, 0), (-1, -1), 3), ("BOTTOMPADDING", (0, 0), (-1, -1), 3)]))
-        story += [KeepTogether([Paragraph("Key words", S["h2"]), wt]),
-                  Paragraph("Example", S["h2"]), Paragraph(f"<i>{esc(l['example'])}</i>", S["body"]),
-                  KeepTogether([Paragraph("Your turn", S["h2"]), Paragraph(esc(l["question"]), S["body"]),
-                                Spacer(1, 6 * mm), Paragraph("_" * 86, S["small"]), Spacer(1, 6 * mm),
-                                Paragraph("_" * 86, S["small"])])]
-        story += [CondPageBreak(40 * mm), Paragraph("Перевод", S["h2"])]
+            story += [Paragraph(esc(p.strip()), S["body"]), Spacer(1, 2.2 * mm)]
+        story += [KeepTogether([Paragraph("KEY WORDS · КЛЮЧЕВЫЕ СЛОВА", S["h2"]), word_grid(l["words"], W)])]
+        ex = [Paragraph(f"“{esc(l['example'])}”", S["quote"])]
+        if l.get("example_ru"):
+            ex.append(Paragraph(esc(l["example_ru"]), S["small"]))
+        story += [KeepTogether([Paragraph("EXAMPLE · ПРИМЕР", S["h2"]), panel([[ex]], SOFT, VIOLET)])]
+        q = [Paragraph(f"<b>{esc(l['question'])}</b>", S["body"])]
+        if l.get("question_ru"):
+            q.append(Paragraph(esc(l["question_ru"]), S["small"]))
+        q += [Spacer(1, 4 * mm), Lines(3)]
+        story += [KeepTogether([Paragraph("YOUR TURN · ВАШ ОТВЕТ", S["h2"]), panel([[q]], CREAM, CORAL)])]
+        story += [CondPageBreak(45 * mm), Paragraph("ПЕРЕВОД", S["h2"])]
+        tr = []
         for p in l["text_ru"].split("\n\n"):
-            story += [Paragraph(esc(p.strip()), S["rubody"]), Spacer(1, 1.5 * mm)]
-        story.append(Paragraph(f"<i>{esc(l.get('example_ru', ''))}</i>", S["rubody"]))
+            tr += [Paragraph(esc(p.strip()), S["rubody"]), Spacer(1, 1.5 * mm)]
+        story.append(panel([[tr]], colors.HexColor("#F7F6F9"), None, pad=10))
 
-    story += [PageBreak(), Paragraph("Answers · Ответы", S["h1"]), Spacer(1, 4 * mm)]
+    story += [PageBreak(), Paragraph("Answers", S["h1"]), Paragraph("Ответы", S["lead"]), Spacer(1, 5 * mm)]
     for i, l in enumerate(lessons, 1):
-        story += [Paragraph(f"<b>{i:02d}. {esc(l['title'])}</b>", S["body"]),
-                  Paragraph(f"{esc(l['answer'])} <font color='#666666'>— {esc(l.get('answer_ru', ''))}</font>", S["body"]),
-                  Spacer(1, 2.5 * mm)]
-    story += [PageBreak(), Paragraph("My new words · Мои новые слова", S["h1"]), Spacer(1, 4 * mm)]
-    story += [Paragraph("_" * 86, S["small"]) for _ in range(28)]
+        body = [Paragraph(f"<b>{esc(l['title'])}</b>", S["body"]),
+                Paragraph(esc(l["answer"]), S["body"])]
+        if l.get("answer_ru"):
+            body.append(Paragraph(esc(l["answer_ru"]), S["small"]))
+        row = Table([[Dot(f"{i:02d}", [VIOLET, CORAL][i % 2], 9 * mm), body]], colWidths=[14 * mm, None])
+        row.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP"), ("LEFTPADDING", (0, 0), (-1, -1), 0),
+                                 ("BOTTOMPADDING", (0, 0), (-1, -1), 7), ("LINEBELOW", (1, 0), (1, 0), 0.5, LINE)]))
+        story.append(KeepTogether(row))
 
-    doc.build(story)
-    tmp_cover.unlink(missing_ok=True)
+    story += [PageBreak(), Paragraph("My new words", S["h1"]), Paragraph("Мои новые слова", S["lead"]),
+              Spacer(1, 6 * mm)]
+    rows = [[Paragraph("<b>English</b>", S["small"]), Paragraph("<b>Русский</b>", S["small"])]] + [["", ""]] * 24
+    t = Table(rows, colWidths=[W / 2] * 2, rowHeights=[7 * mm] + [9 * mm] * 24)
+    t.setStyle(TableStyle([("LINEBELOW", (0, 1), (-1, -1), 0.6, LINE), ("LINEBEFORE", (1, 0), (1, -1), 0.6, LINE),
+                           ("BACKGROUND", (0, 0), (-1, 0), SOFT)]))
+    story.append(t)
+
+    doc.multiBuild(story)
     return out_path
 
 
